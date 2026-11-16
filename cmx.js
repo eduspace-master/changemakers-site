@@ -158,9 +158,9 @@ if(!location.hash){window.scrollTo({top:0,left:0,behavior:"instant"})}
   function inp(key,type,ph,ac){return '<input type="'+type+'" data-in="'+key+'" value="'+esc(H.d[key])+'" placeholder="'+esc(ph||'')+'"'+(ac?' autocomplete="'+ac+'"':'')+'>'}
   function ta(key,ph){return '<textarea data-in="'+key+'" placeholder="'+esc(ph||'')+'">'+esc(H.d[key])+'</textarea>'}
   var progs=[
-    {g:'커리어서프클럽 · 4주 그룹 · 12월 2일 시작',items:[['surf-mt-off','월·수 오프라인 Crew','19시부터 22시'],['surf-mt-on','월·수 온라인 Crew','19시부터 22시'],['surf-tf-off','화·목 오프라인 Crew','19시부터 22시'],['surf-tf-on','화·목 온라인 Crew','19시부터 22시']]},
+    {g:'커리어서프클럽 · 4주 그룹 · 1월 4일 시작',items:[['surf-mt-off','월·수 오프라인 Crew','19시부터 22시'],['surf-mt-on','월·수 온라인 Crew','19시부터 22시'],['surf-tf-off','화·목 오프라인 Crew','19시부터 22시'],['surf-tf-on','화·목 온라인 Crew','19시부터 22시']]},
     {g:'프라임클럽 · 1:1',items:[['prime-new','신입 취업 프로그램','6주 · 1,800,000원'],['prime-move','경력 이직 프로그램','6주 · 2,400,000원'],['prime-pf','포트폴리오 프로그램','4주 · 990,000원'],['prime-intern','인턴십 프로그램','2,500,000원']]},
-    {g:'추가 과정 · 서프클럽 Crew 한정',items:[['interview-2w','심층면접대비 2주 과정','Crew 한정가 290,000원']]},
+    {g:'추가 과정 · 서프클럽 Crew 한정',items:[['interview-2w','심층면접대비 2주 과정','AI 역량 인터뷰 준비 포함 · Crew 한정가 290,000원']]},
     {g:'아직 잘 모르겠어요',items:[['unsure','상담하며 함께 정하고 싶어요','지금의 나에게 맞는 방식을 함께 찾아요']]}
   ];
   function progLabel(v){var r='';progs.forEach(function(g){g.items.forEach(function(it){if(it[0]===v)r=it[1]})});return r}
