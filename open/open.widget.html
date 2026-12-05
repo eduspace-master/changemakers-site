@@ -319,5 +319,90 @@
 <script src="__BASE__open/open.js" defer></script>
 
 <!-- 상담 폼 전송: 기존 위젯에서 그대로 옮김 (구글 폼 전송, 칩, Lead 이벤트, 유입 경로) -->
+<script>
+(function(){
+  /* 구글 폼(srbyon@superlearn.ing 소유)으로 바로 보낸다. 응답은 고객DB "1/11 3기 무료컨설팅 (open)" 탭 */
+  var GF='https://docs.google.com/forms/d/e/1FAIpQLSenXseoZu3K-hHgnr7IIbKZPdqnIlp5InTEchf7dFfAbq5GVA/formResponse';
+  var E={name:'entry.1261601850',phone:'entry.1068197611',mail:'entry.694703043',mode:'entry.303176968',time:'entry.1749779277',day:'entry.630781107',st:'entry.1405886740',prog:'entry.927194019',worry:'entry.641045223',job:'entry.825588165',msg:'entry.1464841943',ok:'entry.843856629',src:'entry.1368571786'};
+  /* 폼 페이지 (2026-12-03 v4): 0 프로그램 안내(질문 없음) 1 1회 무료 컨설팅 신청과 간단 설문 2 연락처 */
+  var $=function(id){return document.getElementById(id)};
+  /* 신청한 곳: 사이트 어디에서 들어왔는지 시트에 남긴다 (2026-12-04). ?from=band(파란 모집 띠), float(플로팅 버튼), 이전 페이지 주소, utm_source */
+  function kSrc(){var q=new URLSearchParams(location.search),f=q.get('from')||'',u=q.get('utm_source')||'',r='';
+    var N={'/':'홈','/cmx-home':'홈','/cmx-home-v2':'홈','/career-surf':'커리어서프클럽','/career-prime':'프라임클럽 1:1','/apply':'프로그램 신청','/changemakers':'체인지메이커스','/stories':'수강 후기','/people':'사람들','/open':'3기 크루 모집','/hello':'상담신청'};
+    var F={band:'파란 모집 띠',float:'플로팅 버튼',popup:'팝업'};
+    try{var R=new URL(document.referrer);if(/changemakers\.to$/.test(R.host)){var pp=R.pathname.replace(/\/+$/,'')||'/';r=pp.indexOf('/shop_view')==0?'상품 상세 페이지':(N[pp]||pp)+' 페이지'}else if(R.host)r='외부 '+R.host.replace(/^www\./,'')}catch(e){}
+    var a=[];if(f)a.push(F[f]||f);if(r)a.push(r+'에서');if(u)a.push('utm '+u);
+    return a.join(' · ')||'직접 링크 (문자, 카톡 안내 등)'}
+
+  var S={mode:'',day:[],st:'',prog:[],slot:{}};
+  var TM=['14:00','14:30','15:00','15:30','16:00','16:30'];
+  var WD=['일','월','화','수','목','금','토'];
+  function chips(box,items,one,key){
+    box.innerHTML=items.map(function(t){var p=t.split('|');return '<button type="button" aria-pressed="false" data-v="'+p[0]+'">'+(p[2]||p[0])+(p[1]?'<small>'+p[1]+'</small>':'')+'</button>'}).join('');
+    [].forEach.call(box.querySelectorAll('button'),function(b){b.addEventListener('click',function(){
+      if(one){var was=b.getAttribute('aria-pressed')==='true';[].forEach.call(box.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed',!was);S[key]=was?'':b.dataset.v}
+      else{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');S[key]=[].filter.call(box.querySelectorAll('button'),function(x){return x.getAttribute('aria-pressed')==='true'}).map(function(x){return x.dataset.v})}
+      box.classList.remove('kbad');
+    })});
+  }
+  var mode=$('kmode');
+  [].forEach.call(mode.querySelectorAll('button'),function(b){b.addEventListener('click',function(){
+    [].forEach.call(mode.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b)});S.mode=b.dataset.v;mode.classList.remove('kbad');
+  })});
+  var q=new URLSearchParams(location.search),v=q.get('v');
+  if(v==='visit')mode.querySelectorAll('button')[0].click(); if(v==='online')mode.querySelectorAll('button')[1].click();
+  /* 날짜를 고르면 그 날짜 아래에 30분 단위 시간이 나온다 (2026-12-04). 날짜마다 시간 하나 */
+  var days=[],d=new Date();d.setHours(12,0,0,0);
+  while(days.length<10){d.setDate(d.getDate()+1);var w=d.getDay();if(w>0&&w<6){days.push((d.getMonth()+1)+'월 '+d.getDate()+'일 ('+WD[w]+')|'+WD[w]+'|'+(d.getMonth()+1)+'.'+d.getDate())}}
+  chips($('kday'),days,0,'day');
+  var lab={};days.forEach(function(t){var x=t.split('|');lab[x[0]]=x[2]+'<small>'+x[1]+'</small>'});
+  function slots(){
+    var box=$('kslot');
+    Object.keys(S.slot).forEach(function(k){if(S.day.indexOf(k)<0)delete S.slot[k]});
+    box.innerHTML=S.day.map(function(k,i){return '<div class="kslot" data-d="'+i+'"><b>'+lab[k]+'</b><div class="kchips">'+TM.map(function(t){return '<button type="button" aria-pressed="'+(S.slot[k]===t)+'" data-t="'+t+'">'+t+'</button>'}).join('')+'</div></div>'}).join('');
+    [].forEach.call(box.querySelectorAll('.kslot'),function(r){var k=S.day[+r.dataset.d];[].forEach.call(r.querySelectorAll('button'),function(b){b.addEventListener('click',function(){
+      var on=b.getAttribute('aria-pressed')!=='true';[].forEach.call(r.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed',on);
+      if(on)S.slot[k]=b.dataset.t;else delete S.slot[k];r.classList.remove('kbad');
+    })})});
+  }
+  $('kday').addEventListener('click',function(e){if(e.target.closest('button'))slots()});
+  chips($('kst'),['재학생 · 졸업예정자','졸업 후 구직 중 (입사 경험 없음)||졸업 후 구직 중','새내기 신입 (졸업 후 1년에서 2년, 짧은 인턴·계약직 포함)||졸업 후 1년에서 2년','경력 2년 이상 · 이직 준비'],1,'st');
+  chips($('kprog'),['커리어서프클럽 대학생반 (월)||서프 대학생반','커리어서프클럽 새내기 신입반 (화)||서프 새내기 신입반','커리어서프클럽 온라인반 (목)||서프 온라인반','프라임클럽 1:1 신입 취업||프라임 1:1 신입','프라임클럽 1:1 경력 이직||프라임 1:1 이직','아직 모르겠어요, 상담에서 정할게요||아직 모르겠어요'],0,'prog');
+  var p=q.get('p');
+  function pick(box,txt){[].forEach.call(box.querySelectorAll('button'),function(b){if(b.dataset.v.indexOf(txt)===0&&b.getAttribute('aria-pressed')!=='true')b.click()})}
+  if(p==='prime')pick($('kprog'),'프라임클럽 1:1 신입');if(p==='prime2')pick($('kprog'),'프라임클럽 1:1 경력');
+  [].forEach.call(document.querySelectorAll('[data-pick]'),function(a){a.addEventListener('click',function(){pick($('kprog'),a.dataset.pick)})});
+  $('kphone').addEventListener('input',function(){var n=this.value.replace(/[^0-9]/g,'').slice(0,11);this.value=n.length<4?n:n.length<8?n.slice(0,3)+'-'+n.slice(3):n.slice(0,3)+'-'+n.slice(3,n.length-4)+'-'+n.slice(-4)});
+  ['kname','kphone'].forEach(function(id){$(id).addEventListener('input',function(){this.classList.remove('kbad')})});
+  function err(m,el){var e=$('kerr');e.textContent=m;e.classList.add('kon');if(el){el.classList.add('kbad');el.scrollIntoView({behavior:'smooth',block:'center'})}return false}
+  $('kfm').addEventListener('submit',function(ev){
+    ev.preventDefault();$('kerr').classList.remove('kon');
+    var name=$('kname').value.trim(),phone=$('kphone').value.trim();
+    if(!name)return err('이름을 적어 주세요.',$('kname'));
+    if(!/^01[016789][0-9]{7,8}$/.test(phone.replace(/[^0-9]/g,'')))return err('연락처를 다시 확인해 주세요.',$('kphone'));
+    if(!S.mode)return err('대면과 비대면 중 하나를 골라 주세요.',mode);
+    if(!S.day.length)return err('원하는 날짜를 하나 이상 골라 주세요.',$('kday'));
+    for(var i=0;i<S.day.length;i++){if(!S.slot[S.day[i]])return err(S.day[i]+'의 시간을 골라 주세요.',$('kslot').children[i])}
+    if(!S.st)return err('지금 상황을 골라 주세요.',$('kst'));
+    if(!S.prog.length)return err('관심 있는 프로그램을 골라 주세요.',$('kprog'));
+    if(!$('kok').checked)return err('개인정보 수집과 이용에 동의해 주세요.',$('kok').parentNode);
+    var f=new URLSearchParams();
+    /* 날짜 칸에는 "12월 9일 (수) 14:30"처럼 날짜와 시간을, "편한 시간" 칸에는 고른 시간(폼 선택지와 같은 글자)을 보낸다 */
+    var pairs=S.day.map(function(k){return k+' '+S.slot[k]}),times=TM.filter(function(t){return S.day.some(function(k){return S.slot[k]===t})});
+    f.append(E.name,name);f.append(E.phone,phone);f.append(E.mail,'');f.append(E.mode,S.mode);
+    f.append(E.day,pairs.join(', '));times.forEach(function(t){f.append(E.time,t)});f.append(E.st,S.st);
+    S.prog.forEach(function(x){f.append(E.prog,x)});
+    f.append(E.job,'');f.append(E.msg,$('kmsg').value.trim());f.append(E.ok,'동의합니다');f.append(E.src,kSrc());
+    f.append('pageHistory','0,1,2');
+    var b=$('ksend');b.disabled=true;b.textContent='보내는 중...';
+    fetch(GF,{method:'POST',mode:'no-cors',body:f}).then(function(){
+      try{if(window.fbq)fbq('track','Lead',{content_name:'1월 개강 1회 무료 컨설팅'});if(window.gtag)gtag('event','generate_lead',{method:'open'})}catch(e){}
+      $('kfm').style.display='none';
+      $('ksum').innerHTML='<b>'+S.mode+'</b><br>원하는 시간: '+pairs.join(', ')+'<br>연락처: '+phone;
+      $('kdone').classList.add('kon');$('kform').scrollIntoView({behavior:'smooth',block:'start'});
+    },function(){b.disabled=false;b.textContent='1회 무료 컨설팅 신청하기';err('전송 중 문제가 생겼어요. 잠시 후 다시 시도하거나 카카오톡으로 알려 주세요.')});
+  });
+})();
+</script>
 
 <script src="https://cdn.jsdelivr.net/gh/eduspace-master/changemakers-site@8661549/cmx.js"></script>
