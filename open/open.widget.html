@@ -1,0 +1,319 @@
+<!-- /open 최종안(v7) · 체인지메이커스 3기 개강 안내(두 프로그램) → 무료 상담 · 라이브 홈의 시각 언어(떠 있는 카드, 스크롤 스토리, 합격 띠) + V4 지침 (2026-12-05)
+     아임웹 코드 위젯 하나에 들어가는 원본.
+     __BASE__ = https://cdn.jsdelivr.net/gh/eduspace-master/changemakers-site@<이 파일이 들어간 커밋 SHA>/
+     __IMG__  = https://cdn.jsdelivr.net/gh/eduspace-master/changemakers-site@4a4669e/img/
+     상담 폼의 전송(구글 폼), 칩 생성, Lead 이벤트는 페이지의 기존 푸터 코드가 맡는다. 폼의 id는 바꾸지 않는다. -->
+<script>document.documentElement.classList.add('op-js')</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/eduspace-master/changemakers-site@8661549/cmx.css">
+<link rel="stylesheet" href="__BASE__open/open.css">
+<div id="cmx" class="op-cmx">
+<header class="site-header">
+  <a class="brand" href="/cmx-home" aria-label="체인지메이커스 홈"><b class="op-mark">CHANGEMAKERS<span aria-hidden="true">®</span></b><small>NEXT</small></a>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="/changemakers">체인지메이커스</a>
+    <a href="/career-surf">커리어서프클럽</a>
+    <a href="/career-prime">프라임클럽 1:1</a>
+    <a href="/stories">수강 후기</a>
+  </nav>
+  <div class="hd-r"><div class="acct" id="cmxAcct"><a href="/login">로그인</a><a href="/site_join_pattern_choice">회원가입</a></div><a class="nav-sub" href="/apply">3기 신청하기</a><a class="nav-cta" href="#op-consult">무료 상담 신청</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">메뉴</button>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobileNav" hidden>
+  <a href="/cmx-home">처음으로</a>
+  <a href="/career-surf">커리어서프클럽 <span class="tag11">7주 그룹</span></a>
+  <a href="/career-prime">프라임클럽 <span class="tag11">6주 1:1</span></a>
+  <a href="/stories">수강 후기</a>
+  <a href="/apply">프로그램 신청</a>
+  <a href="#op-consult">무료 상담 신청</a>
+  <a href="/login" data-acct-m>로그인 · 회원가입</a>
+</nav>
+</div>
+
+<div class="op" id="op">
+
+  <!-- 01 히어로: 블루 색면, 실제 수업 사진 위로 떠오르는 일정·피드백 카드 -->
+  <section class="w-hero" id="op-top" data-enter>
+    <div class="wrap w-hero__grid hero-text">
+      <div class="w-hero__text">
+        <p class="w-pill"><i aria-hidden="true"></i>1월 11일 개강<b class="w-dday" id="op-dday" hidden></b></p>
+        <h1 class="w-h1"><span class="w-ln"><span>체인지메이커스</span></span><span class="w-ln"><span><em>3기 개강</em></span></span></h1>
+        <p class="w-sub">취업 준비, 1월 11일부터 같이 시작합니다.</p>
+        <p class="w-facts"><span><b>그룹</b> 커리어서프클럽 7주</span><span><b>1:1</b> 프라임클럽 6주</span></p>
+        <div class="w-cta" id="op-hero-cta">
+          <a class="w-btn w-btn--white" href="#op-consult">3기 무료 상담</a>
+          <a class="w-tl w-tl--white" href="#op-plan">3기 일정 보기</a>
+        </div>
+      </div>
+      <div class="w-hero__vis">
+        <figure class="w-photo"><img src="__IMG__ev4.jpg" width="1400" height="1050" alt="원형으로 둘러앉아 서로 질문을 주고받는 커리어서프클럽 워크숍" fetchpriority="high"></figure>
+        <div class="w-float w-float--a" aria-hidden="true">
+          <p class="w-float__h"><b>3기 첫 수업</b><span>1월</span></p>
+          <ul class="w-cal"><li><b>11</b><span>월</span><em>대학생반</em></li><li><b>12</b><span>화</span><em>신입반</em></li><li><b>14</b><span>목</span><em>온라인반</em></li></ul>
+        </div>
+        <div class="w-float w-float--b" aria-hidden="true">
+          <p class="w-float__h"><b>컨설턴트 피드백</b><span>코칭 예시</span></p>
+          <p class="w-note">"성실했다" 대신, 매대를 옮기고 반응을 확인한 <mark>행동과 결과</mark>로 써 보세요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 3기 프로그램: 두 카드 위아래로. 겉에 개강일·반·수강료, 누르면 자세히 -->
+  <section class="w-sec w-progs2" id="op-plan">
+    <div class="wrap">
+      <p class="w-eyebrow">Programs</p>
+      <h2 class="w-h2">3기 프로그램</h2>
+      <p class="w-p">같이 할지, 1:1로 할지 고르세요.</p>
+      <div class="w-pc w-pc--surf" id="op-pc-surf">
+        <button class="w-pc__h" type="button" aria-expanded="false" aria-controls="op-pcb-surf">
+          <span class="w-pc__num" aria-hidden="true">07</span>
+          <span class="w-pc__t"><b>커리어서프클럽</b><span>7주 그룹 취업컨설팅</span></span>
+          <span class="w-pc__hook">같이 하니까 끝까지. 비용은 가볍게.</span>
+          <span class="w-pc__chips"><em>1.11 월 대학생반</em><em>1.12 화 신입반</em><em>1.14 목 온라인반</em></span>
+          <span class="w-pc__fee">월 44.5만원<small>2개월 · 총 89만원</small></span>
+          <span class="w-pc__more">자세히 보기</span>
+        </button>
+        <div class="w-pc__b" id="op-pcb-surf" hidden>
+          <dl class="w-pc__dl">
+            <div><dt>방식</dt><dd>매주 한 번, 그룹 강의 · 워크숍 · 개인 피드백</dd></div>
+            <div class="w-pc__classes"><dt>반과 개강</dt><dd>
+              <p><b>1.11 월</b><span>대학생반</span><em>오프라인</em><small>19:00부터 22:00 · 도곡동 · 재학생, 졸업 예정자, 경력 없는 졸업생</small></p>
+              <p><b>1.12 화</b><span>신입반</span><em>오프라인</em><small>19:00부터 22:00 · 도곡동 · 졸업 후 1년에서 2년, 짧은 인턴·계약직 경험</small></p>
+              <p><b>1.14 목</b><span>온라인반</span><em class="on">온라인</em><small>20:00부터 21:30 · 라이브 · 지방에 살거나 일하면서 준비하는 분</small></p>
+            </dd></div>
+            <div><dt>개인 코칭</dt><dd>오프라인반: 이력서 리뷰 1회, 마지막 1:1 코칭 1회<br>온라인반: 코치 서면 피드백 2회, 다시보기 영상</dd></div>
+            <div><dt>수강료</dt><dd><b class="w-pc__price">월 44.5만원</b>오프라인 2개월 분납 · 총 89만원<br>온라인반은 상담에서 안내</dd></div>
+          </dl>
+          <p class="w-fine">일정은 바뀔 수 있습니다.</p>
+          <div class="w-pc__cta"><a class="w-btn w-btn--white" href="#op-consult">3기 무료 상담</a><a class="w-tl w-tl--white" href="/apply">3기 신청하기</a></div>
+        </div>
+      </div>
+      <div class="w-pc w-pc--prime" id="op-pc-prime">
+        <button class="w-pc__h" type="button" aria-expanded="false" aria-controls="op-pcb-prime">
+          <span class="w-pc__num" aria-hidden="true">06</span>
+          <span class="w-pc__t"><b>프라임클럽</b><span>6주 1:1 취업·이직 컨설팅</span></span>
+          <span class="w-pc__hook">1:1로 집중해서 결과까지.</span>
+          <span class="w-pc__chips"><em>상시 모집</em><em>대면 · 온라인</em></span>
+          <span class="w-pc__fee">119만원부터<small>온라인 1:1 신입 기준</small></span>
+          <span class="w-pc__more">자세히 보기</span>
+        </button>
+        <div class="w-pc__b" id="op-pcb-prime" hidden>
+          <dl class="w-pc__dl">
+            <div><dt>방식</dt><dd>전담 컨설턴트가 6주 동안 매주 1:1. 커리어서프클럽 그룹 수업과 IMAGE DAY도 함께</dd></div>
+            <div><dt>6주 흐름</dt><dd><ol class="w-flow6"><li>진단</li><li>전략</li><li>서류</li><li>지원</li><li>표현·이미지</li><li>면접</li></ol></dd></div>
+            <div><dt>과정</dt><dd><p class="w-two"><span><b>신입 취업</b>정규직 경력이 없거나 짧은 분 · 목표 기업 매칭, 마스터 서류 첨삭, 실무진·임원 모의면접</span><span><b>경력 이직</b>정규직 경력 2년 이상 · 마스터 경력기술서, 레퍼런스 체크, 연봉 협상 준비</span></p></dd></div>
+            <div><dt>진행과 시작</dt><dd>대면(도곡동) 또는 온라인 1:1 · 상시 모집, 시작일은 상담에서 정합니다</dd></div>
+            <div><dt>수강료</dt><dd><b class="w-pc__price">신입 180 · 경력 240만원</b>대면 1:1 (VAT 포함)<br>온라인 1:1은 신입 119 · 경력 149만원</dd></div>
+          </dl>
+          <div class="w-pc__cta"><a class="w-btn w-btn--white" href="#op-consult">3기 무료 상담</a><a class="w-tl w-tl--white" href="/career-prime">프라임클럽 자세히</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 취업 시장이 바뀌었습니다: 바뀐 것마다 몇 주차에 준비하는지 -->
+  <section class="w-sec w-mkt" id="op-mkt">
+    <div class="wrap">
+      <p class="w-eyebrow">Why now</p>
+      <h2 class="w-h2">취업 시장이 바뀌었습니다.</h2>
+      <p class="w-p">자소서만으로는 안 됩니다.</p>
+      <div class="w-mkt__grid" data-play>
+        <article class="w-mk w-mk--big">
+          <p class="w-mk__k">졸업 후 1년 이상 미취업 청년 비중</p>
+          <p class="w-mk__n"><b class="w-count" data-to="48.6" data-dec="1">48.6</b>%</p>
+          <p class="w-mk__t">2009년 이후 가장 높은 수준입니다.</p>
+          <ul class="w-yrs" aria-hidden="true"><li style="--v:.517"><i></i><b>51.7%</b><span>2009</span></li><li style="--v:.466"><i></i><b>46.6%</b><span>2025</span></li><li class="now" style="--v:.486"><i></i><b>48.6%</b><span>2026</span></li></ul>
+          <p class="w-mk__go"><span>그래서</span>1·2주에 방향부터 잡습니다</p>
+          <p class="w-src">국가데이터처, 경제활동인구조사 청년층 부가조사(각 연도 5월)</p>
+        </article>
+        <article class="w-mk">
+          <p class="w-mk__k">신입의 AI 활용 능력을 보는 기업</p>
+          <p class="w-mk__n w-mk__n--s"><b class="w-count" data-to="63">63</b>%</p>
+          <div class="w-split" aria-hidden="true"><i style="--w:20%"></i><i style="--w:43%"></i><i style="--w:37%"></i></div>
+          <p class="w-split__l" aria-hidden="true"><span>공식 반영 20%</span><span>참고 43%</span><span>반영 안 함 37%</span></p>
+          <p class="w-mk__go"><span>그래서</span>6주에 AI 면접을 녹화로 연습합니다</p>
+          <p class="w-src">한국경제인협회, 매출 상위 1000대 기업 중 200곳 조사(2026년 11월)</p>
+        </article>
+        <article class="w-mk">
+          <p class="w-mk__k">면접에서 보는 것</p>
+          <p class="w-mk__q">글로 쓴 나보다,<br>생각하고 말하는 나를 봅니다.</p>
+          <ul class="w-news"><li><em>서류</em>자기소개서 대신 AI로 문제를 풀어 본 경험을 묻는 기업</li><li><em>면접</em>반나절 동안 과제와 심층 질문으로 사고력을 보는 면접</li></ul>
+          <p class="w-mk__go"><span>그래서</span>4주 서류·지원, 6주 말하기 훈련</p>
+          <p class="w-src">이데일리(2026.8.31), 아이뉴스24 등 언론 보도 정리</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 7주 동안 하는 것: 파도 타임라인, 누르면 그 주가 열린다 -->
+  <section class="w-sec w-weeks" id="op-weeks">
+    <div class="wrap">
+      <p class="w-eyebrow">Career Surf Club · 7 Weeks</p>
+      <h2 class="w-h2">7주 동안 하는 것</h2>
+      <p class="w-p">매주 한 번 · 강의 → 워크숍 → 피드백</p>
+      <div class="w-pin"><div class="w-stage">
+      <div class="w-tl7">
+        <svg class="w-tl7__wave" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 170 C 120 170, 140 140, 200 132 S 330 122, 360 116 S 470 96, 520 92 S 640 84, 680 80 S 790 58, 840 52 S 950 20, 1000 14"/></svg>
+        <div class="w-tl7__nodes" role="tablist" aria-label="주차"><button class="w-node" role="tab" id="op-wt1" aria-controls="op-wk1" aria-selected="true" style="--x:4%;--y:78%"><b>1</b><span>나의 이야기</span></button><button class="w-node" role="tab" id="op-wt2" aria-controls="op-wk2" aria-selected="false" tabindex="-1" style="--x:20%;--y:66%"><b>2</b><span>기업 분석</span></button><button class="w-node" role="tab" id="op-wt3" aria-controls="op-wk3" aria-selected="false" tabindex="-1" style="--x:36%;--y:58%"><b>3</b><span>강점</span></button><button class="w-node" role="tab" id="op-wt4" aria-controls="op-wk4" aria-selected="false" tabindex="-1" style="--x:52%;--y:46%"><b>4</b><span>서류·지원</span></button><button class="w-node" role="tab" id="op-wt5" aria-controls="op-wk5" aria-selected="false" tabindex="-1" style="--x:68%;--y:40%"><b>5</b><span>IMAGE DAY</span></button><button class="w-node" role="tab" id="op-wt6" aria-controls="op-wk6" aria-selected="false" tabindex="-1" style="--x:84%;--y:26%"><b>6</b><span>AI 면접</span></button><button class="w-node" role="tab" id="op-wt7" aria-controls="op-wk7" aria-selected="false" tabindex="-1" style="--x:97%;--y:8%"><b>7</b><span>MAKE WAVES</span></button></div>
+      </div>
+      <div class="w-wks" data-play>
+        <article class="w-wk" id="op-wk1" role="tabpanel" aria-labelledby="op-wt1">
+          <div class="w-wk__vis" aria-hidden="true"><ul class="w-resume"><li>학생회 홍보부</li><li>카페 아르바이트</li><li class="pick">편의점 아르바이트 2년<em>메인 스토리</em></li><li>마케팅 공모전 참가</li></ul><p class="w-arrow">관찰 → 대응 → 결과 → <b>마케팅 직무 역량</b></p></div>
+          <div class="w-wk__txt">
+            <p class="w-wk__n">1주 · Personal Story</p>
+            <h3>나의 이야기가 무기가 됩니다</h3>
+            <p>질문에 답하며 지금까지의 경험을 다시 꺼내, 직무에 맞는 이야기로 엮습니다.</p>
+            <p class="w-take"><span>가져가는 것</span>커리어 타임라인 · Before 녹화</p>
+          </div>
+        </article>
+        <article class="w-wk" id="op-wk2" role="tabpanel" aria-labelledby="op-wt2" hidden>
+          <div class="w-wk__vis" aria-hidden="true"><p class="w-big"><b class="w-count" data-to="30">30</b><span>지원할 기업</span></p><ul class="w-tbars"><li><span>상향</span><i style="--v:.33"></i><b>5</b></li><li><span>적정</span><i style="--v:1"></i><b>15</b></li><li><span>안정</span><i style="--v:.67"></i><b>10</b></li></ul></div>
+          <div class="w-wk__txt">
+            <p class="w-wk__n">2주 · Target 30</p>
+            <h3>지원할 기업, 직접 분석합니다</h3>
+            <p>산업과 직무를 살펴보고 상향 5, 적정 15, 안정 10으로 지원할 30곳을 정합니다.</p>
+            <p class="w-take"><span>가져가는 것</span>Target 30 지원 리스트</p>
+          </div>
+        </article>
+        <article class="w-wk" id="op-wk3" role="tabpanel" aria-labelledby="op-wt3" hidden>
+          <div class="w-wk__vis" aria-hidden="true"><svg class="w-radar" viewBox="0 0 200 180"><g transform="translate(100 95)" fill="none" stroke="#E1E4EC"><polygon points="0,-70 66.6,-21.6 41.1,56.6 -41.1,56.6 -66.6,-21.6"/><polygon points="0,-46 43.7,-14.2 27,37.2 -27,37.2 -43.7,-14.2"/><polygon points="0,-23 21.9,-7.1 13.5,18.6 -13.5,18.6 -21.9,-7.1"/><path d="M0 0V-70M0 0L66.6-21.6M0 0L41.1 56.6M0 0L-41.1 56.6M0 0L-66.6-21.6"/><polygon class="w-radar__v" points="0,-60 52,-17 20,28 -33,45 -45,-15" fill="rgba(23,69,255,.16)" stroke="#1745FF" stroke-width="2.5"/></g></svg><p class="w-words"><span>강점 진단 검사</span><span>나를 설명하는 세 단어</span></p></div>
+          <div class="w-wk__txt">
+            <p class="w-wk__n">3주 · 강점과 나다움</p>
+            <h3>나만의 강점을 찾습니다</h3>
+            <p>강점 진단 검사로 강점을 확인하고, 나를 설명하는 세 단어를 고릅니다.</p>
+            <p class="w-take"><span>가져가는 것</span>나를 설명하는 키워드 3개</p>
+          </div>
+        </article>
+        <article class="w-wk" id="op-wk4" role="tabpanel" aria-labelledby="op-wt4" hidden>
+          <div class="w-wk__vis" aria-hidden="true"><p class="w-doc">편의점에서 2년 동안 일하며 <u>성실하게</u> 근무했습니다.</p><p class="w-bub"><b>컨설턴트</b>행동과 결과로 바꿔 보세요. 매대를 어떻게 바꿨나요?</p><p class="w-doc w-doc--new">손님 동선을 보고 매대를 바꾼 뒤, 판매량과 반응을 확인했습니다.<em>제출 완료</em></p></div>
+          <div class="w-wk__txt">
+            <p class="w-wk__n">4주 · 서류와 라이브 지원</p>
+            <h3>서류 쓰고, 그 자리에서 지원합니다</h3>
+            <p>같이 고친 서류로 수업 시간에 실제로 지원합니다.</p>
+            <p class="w-take"><span>가져가는 것</span>제출한 지원서</p>
+          </div>
+        </article>
+        <article class="w-wk" id="op-wk5" role="tabpanel" aria-labelledby="op-wt5" hidden>
+          <div class="w-wk__vis" aria-hidden="true"><div class="w-drape"><svg class="w-drape__p" viewBox="0 0 200 200"><circle cx="100" cy="70" r="38" fill="#D9D3CB"/><path d="M30 200c4-48 32-74 70-74s66 26 70 74z" fill="#D9D3CB"/></svg><span class="w-drape__c"></span></div><p class="w-tone"><span class="on">웜톤</span><span>쿨톤</span></p><ul class="w-guide"><li><b>컬러</b>나에게 어울리는 색</li><li><b>첫인상</b>시선과 자세</li><li><b>목소리</b>결론부터, 한 톤 낮게</li></ul></div>
+          <div class="w-wk__txt">
+            <p class="w-wk__n">5주 · IMAGE DAY</p>
+            <h3>첫인상도 준비합니다</h3>
+            <p>이미지 전문가와 퍼스널 컬러, 스타일, 목소리를 점검합니다.</p>
+            <p class="w-take"><span>가져가는 것</span>나의 이미지 가이드</p>
+          </div>
+        </article>
+        <article class="w-wk w-wk--ink" id="op-wk6" role="tabpanel" aria-labelledby="op-wt6" hidden>
+          <div class="w-wk__vis" aria-hidden="true"><div class="w-recbox"><p class="w-rec"><i></i>REC <span class="w-timer">00:00</span></p><p class="w-recq">이 직무에서 AI를 어떻게 활용하겠습니까?</p><div class="w-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+          <div class="w-wk__txt">
+            <p class="w-wk__n">6주 · AI 역량면접과 구술</p>
+            <h3>AI 면접, 내 말로 답합니다</h3>
+            <p>AI 역량면접을 녹화로 연습하고, 생각을 말로 정리해 전하는 훈련을 합니다.</p>
+            <p class="w-take"><span>가져가는 것</span>녹화 피드백</p>
+          </div>
+        </article>
+        <article class="w-wk" id="op-wk7" role="tabpanel" aria-labelledby="op-wt7" hidden>
+          <div class="w-wk__vis" aria-hidden="true"><div class="w-ba"><div><p class="w-ba__k">1주</p><ul><li>Before 녹화</li></ul></div><div class="w-ba__after"><p class="w-ba__k">7주 · WAVE BOOK</p><ul><li>커리어 타임라인</li><li>Target 30 리스트</li><li>키워드 3개</li><li>제출한 지원서</li><li>이미지 가이드</li><li>녹화 피드백</li></ul></div></div></div>
+          <div class="w-wk__txt">
+            <p class="w-wk__n">7주 · MAKE WAVES · FINAL</p>
+            <h3>완전히 달라진 나</h3>
+            <p>7주 결과물을 한 권으로 묶고, 첫날의 나와 나란히 놓아 봅니다.</p>
+            <p class="w-take"><span>가져가는 것</span>WAVE BOOK</p>
+          </div>
+        </article>
+      </div>
+      </div></div>
+      <div class="w-wks__nav"><button class="w-arr" type="button" data-step="-1" aria-label="이전 주차">←</button><p class="w-wks__pos" aria-hidden="true"><b>1</b> / 7</p><button class="w-arr" type="button" data-step="1" aria-label="다음 주차">→</button></div>
+      <p class="w-ex">예시 화면</p>
+    </div>
+  </section>
+
+  <!-- 05 결과: 합격 기록과 수료생 인터뷰 -->
+  <section class="w-res w-res--in" aria-labelledby="op-res-h">
+    <div class="wrap w-res__head">
+      <h2 class="w-res__t" id="op-res-h">참여자 합격 기록</h2>
+      <button class="w-res__pause" type="button" aria-pressed="false">멈추기</button>
+    </div>
+    <div class="w-marq"><ul class="w-marq__row"><li><em class="f">최종</em>안양저축은행</li><li><em class="d">서류</em>현대엘리베이터</li><li><em class="d">서류</em>롯데케미칼</li><li><em class="f">최종</em>고용노동부</li><li><em class="d">서류</em>CJ대한통운</li><li><em class="d">서류</em>한화에너지</li><li><em class="f">최종</em>한국농수산식품유통공사</li><li><em class="d">서류</em>롯데칠성음료</li><li><em class="d">서류</em>대한항공</li><li><em class="f">최종</em>한국도로교통공단</li><li><em class="d">서류</em>E1</li><li><em class="d">서류</em>메트라이프생명</li><li><em class="f">최종</em>뱅크샐러드</li><li><em class="d">서류</em>삼성카드</li><li><em class="d">서류</em>현대자동차</li><li><em class="f">최종</em>아정네트웍스</li><li><em class="d">서류</em>팀스파르타</li><li><em class="d">서류</em>일동후디스</li><li><em class="f">최종</em>우아한형제들</li></ul><ul class="w-marq__row" aria-hidden="true"><li><em class="f">최종</em>안양저축은행</li><li><em class="d">서류</em>현대엘리베이터</li><li><em class="d">서류</em>롯데케미칼</li><li><em class="f">최종</em>고용노동부</li><li><em class="d">서류</em>CJ대한통운</li><li><em class="d">서류</em>한화에너지</li><li><em class="f">최종</em>한국농수산식품유통공사</li><li><em class="d">서류</em>롯데칠성음료</li><li><em class="d">서류</em>대한항공</li><li><em class="f">최종</em>한국도로교통공단</li><li><em class="d">서류</em>E1</li><li><em class="d">서류</em>메트라이프생명</li><li><em class="f">최종</em>뱅크샐러드</li><li><em class="d">서류</em>삼성카드</li><li><em class="d">서류</em>현대자동차</li><li><em class="f">최종</em>아정네트웍스</li><li><em class="d">서류</em>팀스파르타</li><li><em class="d">서류</em>일동후디스</li><li><em class="f">최종</em>우아한형제들</li></ul></div>
+    <div class="w-marq w-marq--rev"><ul class="w-marq__row"><li><em class="d">서류</em>오설록</li><li><em class="d">서류</em>LG전자</li><li><em class="f">최종</em>극동유화</li><li><em class="d">서류</em>한국알콘</li><li><em class="d">서류</em>시몬스</li><li><em class="f">최종</em>구름</li><li><em class="d">서류</em>메가존클라우드</li><li><em class="d">서류</em>쿠팡</li><li><em class="f">최종</em>한국정보통신진흥협회</li><li><em class="d">서류</em>동원홈푸드</li><li><em class="d">서류</em>BGF리테일</li><li><em class="f">최종</em>제논</li><li><em class="d">서류</em>한국투자증권</li><li><em class="d">서류</em>현대카드</li><li><em class="f">최종</em>GLG 그룹</li><li><em class="f">최종</em>경기창조경제혁신센터</li><li><em class="f">최종</em>큐브엔터테인먼트</li><li><em class="f">최종</em>한국변호사협회</li><li><em class="f">최종</em>삼덕회계법인</li></ul><ul class="w-marq__row" aria-hidden="true"><li><em class="d">서류</em>오설록</li><li><em class="d">서류</em>LG전자</li><li><em class="f">최종</em>극동유화</li><li><em class="d">서류</em>한국알콘</li><li><em class="d">서류</em>시몬스</li><li><em class="f">최종</em>구름</li><li><em class="d">서류</em>메가존클라우드</li><li><em class="d">서류</em>쿠팡</li><li><em class="f">최종</em>한국정보통신진흥협회</li><li><em class="d">서류</em>동원홈푸드</li><li><em class="d">서류</em>BGF리테일</li><li><em class="f">최종</em>제논</li><li><em class="d">서류</em>한국투자증권</li><li><em class="d">서류</em>현대카드</li><li><em class="f">최종</em>GLG 그룹</li><li><em class="f">최종</em>경기창조경제혁신센터</li><li><em class="f">최종</em>큐브엔터테인먼트</li><li><em class="f">최종</em>한국변호사협회</li><li><em class="f">최종</em>삼덕회계법인</li></ul></div>
+    <p class="wrap w-fine">기존 1:1 컨설팅 참여자의 서류·최종 합격 기록입니다. 기업 이름은 제휴나 채용 보장을 뜻하지 않습니다.</p>
+  </section>
+
+  <!-- 04-2 수료생 인터뷰 -->
+  <section class="w-sec w-vids" id="op-videos">
+    <div class="wrap">
+      <p class="w-eyebrow">Real Voices</p>
+      <h2 class="w-h2">2기 수료생 이야기</h2>
+      <ul class="w-track">
+        <li class="w-vid">
+          <div class="w-vid__m"><img src="https://i.ytimg.com/vi/Pm5BXdV0Izw/oar1.jpg" width="1080" height="1920" alt="" loading="lazy"><button class="w-play" type="button" data-yt="Pm5BXdV0Izw" aria-label="모정진 수료생 인터뷰 재생"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#fff"/><path d="M22 17l17 11-17 11z" fill="#1745FF"/></svg></button></div>
+          <div class="w-vid__f"><span class="w-tag">멘토링</span><p>“멘토링을 이렇게까지 해 줄 줄 몰랐어요.”</p><small>모정진 · 2기 수료생</small></div>
+        </li>
+        <li class="w-vid">
+          <div class="w-vid__m"><img src="https://i.ytimg.com/vi/eFckcStf0L4/oar1.jpg" width="1080" height="1920" alt="" loading="lazy"><button class="w-play" type="button" data-yt="eFckcStf0L4" aria-label="박예은 수료생 인터뷰 재생"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#fff"/><path d="M22 17l17 11-17 11z" fill="#1745FF"/></svg></button></div>
+          <div class="w-vid__f"><span class="w-tag">취업 후</span><p>“이겨내고 취업하니까, 날아갈 것 같아요.”</p><small>박예은 · 2기 수료생</small></div>
+        </li>
+      </ul>
+      <div class="w-dots" aria-hidden="true"><i class="on"></i><i></i></div>
+    </div>
+  </section>
+
+  <!-- 06 무료 상담 -->
+  <section class="w-sec w-consult op-contact" id="op-consult">
+    <div class="wrap w-consult__grid">
+      <div class="w-consult__side">
+        <p class="w-eyebrow">1회 무료 상담 진행 중 · 대면 / 비대면</p>
+        <h2 class="w-h2">1월 11일,<br>3기에서 만나요.</h2>
+        <p class="w-p">먼저 30분 무료 상담으로 나에게 맞는 프로그램을 정하세요.</p>
+        <div class="w-people">
+          <img src="__IMG__people/lee-yunsuk-face.png" width="433" height="520" alt="커리어 컨설턴트 이윤숙" loading="lazy">
+          <img src="__IMG__people/seo-rira-face.png" width="433" height="520" alt="라이프 코치 서리라" loading="lazy">
+          <p><b>이윤숙</b> 커리어 컨설턴트<br><b>서리라</b> 라이프 코치</p>
+        </div>
+      </div>
+      <div class="w-form" id="kform">
+        <div class="w-form__h"><h3>무료 상담 신청서</h3><p>남겨 주시면 문자나 카카오톡으로 연락드립니다.</p></div>
+        <form id="kfm" novalidate>
+          <div class="op-step1">
+            <div class="op-field"><label for="kname">이름</label><input class="kin2" id="kname" name="name" autocomplete="name" maxlength="30" aria-describedby="kname-err"><p class="op-ferr" id="kname-err" role="alert"></p></div>
+            <div class="op-field"><label for="kphone">연락처</label><input class="kin2" id="kphone" name="tel" type="tel" inputmode="numeric" autocomplete="tel" maxlength="13" aria-describedby="kphone-err"><p class="op-ferr" id="kphone-err" role="alert"></p></div>
+            <div class="op-field"><p id="kprog-l">관심 과정</p><div class="kchips" id="kprog" role="group" aria-labelledby="kprog-l"></div><p class="op-ferr" id="kprog-err" role="alert"></p></div>
+            <button class="w-btn w-btn--blue op-next" type="button">상담 시간 고르기</button>
+          </div>
+          <div class="op-step2" aria-live="polite">
+            <div class="op-field"><p id="kmode-l">상담 방식</p>
+              <div class="kmode" id="kmode" role="group" aria-labelledby="kmode-l">
+                <button type="button" data-v="대면 컨설팅 (도곡동 샤인스페이스)" aria-pressed="false"><b>대면</b><span>도곡동에서</span></button>
+                <button type="button" data-v="비대면 컨설팅 (온라인, 전화)" aria-pressed="false"><b>비대면</b><span>화상 또는 전화</span></button>
+              </div>
+            </div>
+            <div class="op-field"><p id="kday-l">날짜와 시간 <small>(평일 14시부터 17시)</small></p><div class="kchips kdays" id="kday" role="group" aria-labelledby="kday-l"></div><div class="kslots" id="kslot"></div></div>
+            <div class="op-field"><p id="kst-l">지금 상황</p><div class="kchips" id="kst" role="group" aria-labelledby="kst-l"></div></div>
+            <div class="op-field"><label for="kmsg">가장 큰 고민 한 줄 <small>(선택)</small></label><input class="kin2" id="kmsg" name="message" autocomplete="off" maxlength="300"></div>
+            <label class="kagree"><input type="checkbox" id="kok"><span>상담 진행을 위한 개인정보(이름, 연락처, 작성 내용) 수집과 이용에 동의합니다. 상담 후 1년간 보관하며, 동의하지 않으면 신청할 수 없습니다.</span></label>
+            <p class="kerr" id="kerr" role="alert"></p>
+            <button class="w-btn w-btn--blue ksend" type="submit" id="ksend">무료 상담 신청하기</button>
+          </div>
+          <p class="w-or" aria-hidden="true"><span>또는</span></p>
+          <a class="w-kakao" href="https://pf.kakao.com/_ixlbVX/chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.5c-5 0-9 3.1-9 7 0 2.5 1.7 4.7 4.2 5.9l-.9 3.4c-.1.3.3.6.6.4l4-2.7c.4 0 .7.1 1.1.1 5 0 9-3.1 9-7s-4-7.1-9-7.1z"/></svg>카카오톡으로 상담 시작</a>
+        </form>
+        <div class="kdone" id="kdone" aria-live="polite">
+          <h3>신청이 접수됐습니다.</h3>
+          <p>영업일 하루 안에 문자나 카카오톡으로 연락드려 시간을 정합니다.</p>
+          <div class="ksum" id="ksum"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<nav class="op-bar" aria-label="빠른 신청">
+  <a class="op-bar__kakao" href="https://pf.kakao.com/_ixlbVX/chat" target="_blank" rel="noopener" aria-label="카카오톡으로 묻기"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.5c-5 0-9 3.1-9 7 0 2.5 1.7 4.7 4.2 5.9l-.9 3.4c-.1.3.3.6.6.4l4-2.7c.4 0 .7.1 1.1.1 5 0 9-3.1 9-7s-4-7.1-9-7.1z"/></svg></a>
+  <a class="op-bar__main" href="#op-consult">3기 무료 상담<span class="op-bar__d" id="op-bar-dday" hidden></span></a>
+</nav>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://changemakers.to/"}, {"@type": "ListItem", "position": 2, "name": "1월 개강 안내", "item": "https://changemakers.to/open"}]}, {"@type": "Course", "@id": "https://changemakers.to/open#course", "name": "커리어서프클럽 3기", "description": "체인지메이커스의 7주 그룹 취업컨설팅. 직무 선택부터 기업 지원, AI 활용, 면접까지 전문가와 함께 준비한다.", "inLanguage": "ko", "provider": {"@type": "Organization", "@id": "https://changemakers.to/#org", "name": "체인지메이커스", "url": "https://changemakers.to"}, "offers": {"@type": "Offer", "category": "Paid", "price": "890000", "priceCurrency": "KRW", "url": "https://changemakers.to/apply"}, "hasCourseInstance": [{"@type": "CourseInstance", "name": "대학생반", "courseMode": "Onsite", "startDate": "2027-01-11"}, {"@type": "CourseInstance", "name": "신입반", "courseMode": "Onsite", "startDate": "2027-01-12"}, {"@type": "CourseInstance", "name": "온라인반", "courseMode": "Online", "startDate": "2027-01-14"}]}, {"@type": "Course", "@id": "https://changemakers.to/career-prime#course", "name": "프라임클럽", "description": "전담 컨설턴트가 6주 동안 1:1로 진단, 전략, 서류, 지원, 표현·이미지, 면접을 함께하는 취업·이직 컨설팅.", "inLanguage": "ko", "provider": {"@type": "Organization", "@id": "https://changemakers.to/#org", "name": "체인지메이커스", "url": "https://changemakers.to"}}, {"@type": "VideoObject", "name": "모정진 수료생 인터뷰", "description": "커리어서프클럽 2기 수료생 인터뷰", "thumbnailUrl": "https://i.ytimg.com/vi/Pm5BXdV0Izw/oar1.jpg", "uploadDate": "2026-04-14T19:07:28-07:00", "embedUrl": "https://www.youtube.com/embed/Pm5BXdV0Izw"}, {"@type": "VideoObject", "name": "박예은 수료생 인터뷰", "description": "커리어서프클럽 2기 수료생 인터뷰", "thumbnailUrl": "https://i.ytimg.com/vi/eFckcStf0L4/oar1.jpg", "uploadDate": "2026-04-15T21:00:40-07:00", "embedUrl": "https://www.youtube.com/embed/eFckcStf0L4"}]}</script>
+<script src="__BASE__open/open.js" defer></script>
