@@ -2,7 +2,7 @@
      아임웹 코드 위젯 하나에 들어가는 원본.
      __BASE__ = https://cdn.jsdelivr.net/gh/eduspace-master/changemakers-site@<이 파일이 들어간 커밋 SHA>/
      __IMG__  = https://cdn.jsdelivr.net/gh/eduspace-master/changemakers-site@4a4669e/img/
-     상담 폼의 전송(구글 폼), 칩 생성, Lead 이벤트는 페이지의 기존 푸터 코드가 맡는다. 폼의 id는 바꾸지 않는다. -->
+     상담 폼의 전송(구글 폼), 칩 생성, Lead 이벤트, 유입 경로는 이 위젯 맨 아래 스크립트가 맡는다(예전 위젯에서 그대로 옮김). 폼의 id는 바꾸지 않는다. -->
 <script>document.documentElement.classList.add('op-js')</script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://i.ytimg.com">
@@ -317,3 +317,7 @@
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://changemakers.to/"}, {"@type": "ListItem", "position": 2, "name": "1월 개강 안내", "item": "https://changemakers.to/open"}]}, {"@type": "Course", "@id": "https://changemakers.to/open#course", "name": "커리어서프클럽 3기", "description": "체인지메이커스의 7주 그룹 취업컨설팅. 직무 선택부터 기업 지원, AI 활용, 면접까지 전문가와 함께 준비한다.", "inLanguage": "ko", "provider": {"@type": "Organization", "@id": "https://changemakers.to/#org", "name": "체인지메이커스", "url": "https://changemakers.to"}, "offers": {"@type": "Offer", "category": "Paid", "price": "890000", "priceCurrency": "KRW", "url": "https://changemakers.to/apply"}, "hasCourseInstance": [{"@type": "CourseInstance", "name": "대학생반", "courseMode": "Onsite", "startDate": "2027-01-11"}, {"@type": "CourseInstance", "name": "신입반", "courseMode": "Onsite", "startDate": "2027-01-12"}, {"@type": "CourseInstance", "name": "온라인반", "courseMode": "Online", "startDate": "2027-01-14"}]}, {"@type": "Course", "@id": "https://changemakers.to/career-prime#course", "name": "프라임클럽", "description": "전담 컨설턴트가 6주 동안 1:1로 진단, 전략, 서류, 지원, 표현·이미지, 면접을 함께하는 취업·이직 컨설팅.", "inLanguage": "ko", "provider": {"@type": "Organization", "@id": "https://changemakers.to/#org", "name": "체인지메이커스", "url": "https://changemakers.to"}}, {"@type": "VideoObject", "name": "모정진 수료생 인터뷰", "description": "커리어서프클럽 2기 수료생 인터뷰", "thumbnailUrl": "https://i.ytimg.com/vi/Pm5BXdV0Izw/oar1.jpg", "uploadDate": "2026-04-14T19:07:28-07:00", "embedUrl": "https://www.youtube.com/embed/Pm5BXdV0Izw"}, {"@type": "VideoObject", "name": "박예은 수료생 인터뷰", "description": "커리어서프클럽 2기 수료생 인터뷰", "thumbnailUrl": "https://i.ytimg.com/vi/eFckcStf0L4/oar1.jpg", "uploadDate": "2026-04-15T21:00:40-07:00", "embedUrl": "https://www.youtube.com/embed/eFckcStf0L4"}]}</script>
 <script src="__BASE__open/open.js" defer></script>
+
+<!-- 상담 폼 전송: 기존 위젯에서 그대로 옮김 (구글 폼 전송, 칩, Lead 이벤트, 유입 경로) -->
+
+<script src="https://cdn.jsdelivr.net/gh/eduspace-master/changemakers-site@8661549/cmx.js"></script>
