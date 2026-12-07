@@ -895,3 +895,7 @@ body.doz_sys.op-on #cmx-kakao-btn { display: none !important; }
 .doz_sys .op .w-res__t, .doz_sys .op .w-form__h h3, .doz_sys .op .kdone h3 { line-height: 1.35; }
 .doz_sys .op .kagree, .doz_sys .op .kagree span { font-weight: 400; }
 .doz_sys .op .op-field > label { margin-bottom: 0; }
+@media (min-width: 1024px) {
+.doz_sys .op .w-hero .w-h1 { font-size: clamp(48px, 4.9vw, 72px); }
+.doz_sys .op .w-hero .w-ln { white-space: nowrap; }
+}

@@ -784,3 +784,5 @@ html:not(.op-js) .w-wks { display: block; } html:not(.op-js) .w-ctl { display: n
 /* set outright, because Imweb has its own values for these */
 .op .w-res__t, .op .w-form__h h3, .op .kdone h3 { line-height: 1.35; }
 .op .kagree, .op .kagree span { font-weight: 400; } .op .op-field > label { margin-bottom: 0; }
+/* the two title lines stay two lines on small laptops and tablets on their side */
+@media (min-width: 1024px) { .op .w-hero .w-h1 { font-size: clamp(48px, 4.9vw, 72px); } .op .w-hero .w-ln { white-space: nowrap; } }
