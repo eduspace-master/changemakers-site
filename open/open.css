@@ -667,6 +667,15 @@ html:not(.op-js) .w-wks { display: block; } html:not(.op-js) .w-ctl { display: n
 .w-wk--ink .w-wk__vis { grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); align-content: stretch; gap: 10px; padding: 12px 0; }
 .w-wk--ink .w-recbox { margin: 0 12px; align-content: center; padding: 12px 14px; border-radius: 18px; background: rgba(255,255,255,.07); }
 .w-wk--ink .w-recq { font-size: 16px; } .w-wk--ink .w-wave { height: 38px; } .w-wk--ink .w-recbox { gap: 12px; }
+/* week 6: the AI test comes first, then the class */
+.w-tst { display: grid; gap: 8px; margin: 0 12px; align-content: center; }
+.w-tst > div { position: relative; padding: 12px 16px; border-radius: 16px; background: rgba(255,255,255,.1); }
+.w-tst small { display: block; font-size: 12px; line-height: 1.4; font-weight: 700; color: #A9C1FF; } .w-tst b { display: block; font-size: 18px; line-height: 1.35; font-weight: 800; letter-spacing: -0.03em; }
+.w-tst__a i { display: block; height: 6px; margin-top: 9px; border-radius: 6px; background: linear-gradient(100deg, #6E9BFF, #2A9BFF); transform-origin: 0 50%; }
+.w-tst .w-tst__b { background: var(--blue); } .w-tst__b small { color: #DCE5FF; }
+.w-tst p { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; } .w-tst p span { padding: 4px 9px; border-radius: 99px; background: #fff; color: var(--blue); font-size: 12.5px; line-height: 1.4; font-weight: 800; white-space: nowrap; }
+.op-js .w-wk.on .w-tst__a i { animation: w-tst 1.5s var(--ease) .3s both; } .op-js .w-wk.on .w-tst__b { animation: w-pop .5s var(--ease) 1.6s both; }
+@keyframes w-tst { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 /* phones: the drawing takes about two thirds of the card */
 @media (max-width: 1023px) {
   .w-wk__vis { padding: 16px; }
@@ -677,6 +686,7 @@ html:not(.op-js) .w-wks { display: block; } html:not(.op-js) .w-ctl { display: n
   .w-wk .w-drape { width: 140px; height: 124px; } .w-wk .w-tone { margin: 10px 0; }
   .w-wk .w-book { padding: 16px 20px; } .w-wk .w-book li { padding: 7px 0; font-size: 16px; line-height: 1.5; } .w-wk .w-book .w-ba__k { margin-bottom: 8px; }
   .w-hl li { padding: 12px 15px; }
+  .w-tst { gap: 6px; } .w-tst > div { padding: 9px 14px; } .w-tst small, .w-tst b { display: inline-block; } .w-tst small { margin-right: 8px; } .w-tst b { font-size: 17px; } .w-tst__a i { margin-top: 6px; } .w-tst p { margin-top: 5px; } .w-tst p span { padding: 3px 9px; }
 }
 @media (max-width: 376px) { .w-wk .w-bub b, .w-wk .w-doc .w-tagk { display: none; } }
 @media (max-width: 400px) { .w-wk .w-doc, .w-wk .w-bub { padding: 7px 11px; margin-bottom: 6px; font-size: 12.8px; line-height: 1.38; } }
@@ -700,6 +710,7 @@ html:not(.op-js) .w-wks { display: block; } html:not(.op-js) .w-ctl { display: n
   .w-wk__vis { height: 480px; padding: 36px; } .w-wk--ink .w-wk__vis { margin: 0; overflow: hidden; border-radius: 24px; } .w-wk--ink .w-recbox { margin: 0; padding: 28px; gap: 22px; }
   .w-wk__txt { gap: 14px; padding: 0 0 60px; } .w-wk h3 { font-size: 38px; } .w-wk__d { font-size: 19px; } .w-wk__n { font-size: 15px; }
   .w-wk .w-doc, .w-wk .w-bub { font-size: 16px; padding: 14px 16px; } .w-drape { width: 220px; height: 190px; } .w-hl li { width: 270px; font-size: 16px; padding: 16px 18px; }
+  .w-tst { margin: 0; gap: 14px; } .w-tst > div { padding: 22px 26px; border-radius: 20px; } .w-tst small { font-size: 14px; } .w-tst b { font-size: 25px; } .w-tst__a i { height: 8px; margin-top: 14px; } .w-tst p { gap: 8px; margin-top: 12px; } .w-tst p span { padding: 7px 14px; font-size: 16px; }
   .w-wk--ink .w-recq { font-size: 24px; } .w-wk--ink .w-wave { height: 60px; } .w-book { padding: 34px; } .w-book li { font-size: 20px; padding: 13px 0; }
   .w-ctl { left: auto; right: 40px; bottom: 36px; grid-template-columns: repeat(3, 52px); } .w-ctl button:nth-child(2) { grid-column: auto; }
 }
@@ -786,3 +797,5 @@ html:not(.op-js) .w-wks { display: block; } html:not(.op-js) .w-ctl { display: n
 .op .kagree, .op .kagree span { font-weight: 400; } .op .op-field > label { margin-bottom: 0; }
 /* the two title lines stay two lines on small laptops and tablets on their side */
 @media (min-width: 1024px) { .op .w-hero .w-h1 { font-size: clamp(48px, 4.9vw, 72px); } .op .w-hero .w-ln { white-space: nowrap; } }
+/* narrow laptops: the week 6 steps stay clear of the news cards */
+@media (min-width: 1024px) and (max-width: 1279px) { .w-wk .w-tst { gap: 10px; } .w-wk .w-tst > div { padding: 14px 18px; } .w-wk .w-tst b { font-size: 20px; } .w-wk .w-tst__a i { margin-top: 10px; } .w-wk .w-tst p { gap: 5px; margin-top: 8px; } .w-wk .w-tst p span { padding: 5px 9px; font-size: 13.5px; } }

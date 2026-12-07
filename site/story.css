@@ -127,6 +127,17 @@ html:not(.op-js) #cmx .kx .stw .w-ctl { display: none; }
 #cmx .kx .stw .w-wk--ink .w-recq { font-size: 16px; }
 #cmx .kx .stw .w-wk--ink .w-wave { height: 38px; }
 #cmx .kx .stw .w-wk--ink .w-recbox { gap: 12px; }
+#cmx .kx .stw .w-tst { display: grid; gap: 8px; margin: 0 12px; align-content: center; }
+#cmx .kx .stw .w-tst > div { position: relative; padding: 12px 16px; border-radius: 16px; background: rgba(255,255,255,.1); }
+#cmx .kx .stw .w-tst small { display: block; font-size: 12px; line-height: 1.4; font-weight: 700; color: #A9C1FF; }
+#cmx .kx .stw .w-tst b { display: block; font-size: 18px; line-height: 1.35; font-weight: 800; letter-spacing: -0.03em; }
+#cmx .kx .stw .w-tst__a i { display: block; height: 6px; margin-top: 9px; border-radius: 6px; background: linear-gradient(100deg, #6E9BFF, #2A9BFF); transform-origin: 0 50%; }
+#cmx .kx .stw .w-tst .w-tst__b { background: var(--blue); }
+#cmx .kx .stw .w-tst__b small { color: #DCE5FF; }
+#cmx .kx .stw .w-tst p { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+#cmx .kx .stw .w-tst p span { padding: 4px 9px; border-radius: 99px; background: #fff; color: var(--blue); font-size: 12.5px; line-height: 1.4; font-weight: 800; white-space: nowrap; }
+.op-js #cmx .kx .stw .w-wk.on .w-tst__a i { animation: w-tst 1.5s var(--ease) .3s both; }
+.op-js #cmx .kx .stw .w-wk.on .w-tst__b { animation: w-pop .5s var(--ease) 1.6s both; }
 @media (max-width: 1023px) {
 #cmx .kx .stw .w-wk__vis { padding: 16px; }
 #cmx .kx .stw .w-wk .w-resume { gap: 7px; margin-bottom: 10px; }
@@ -143,6 +154,14 @@ html:not(.op-js) #cmx .kx .stw .w-ctl { display: none; }
 #cmx .kx .stw .w-wk .w-book li { padding: 7px 0; font-size: 16px; line-height: 1.5; }
 #cmx .kx .stw .w-wk .w-book .w-ba__k { margin-bottom: 8px; }
 #cmx .kx .stw .w-hl li { padding: 12px 15px; }
+#cmx .kx .stw .w-tst { gap: 6px; }
+#cmx .kx .stw .w-tst > div { padding: 9px 14px; }
+#cmx .kx .stw .w-tst small, #cmx .kx .stw .w-tst b { display: inline-block; }
+#cmx .kx .stw .w-tst small { margin-right: 8px; }
+#cmx .kx .stw .w-tst b { font-size: 17px; }
+#cmx .kx .stw .w-tst__a i { margin-top: 6px; }
+#cmx .kx .stw .w-tst p { margin-top: 5px; }
+#cmx .kx .stw .w-tst p span { padding: 3px 9px; }
 }
 @media (max-width: 376px) {
 #cmx .kx .stw .w-wk .w-bub b, #cmx .kx .stw .w-wk .w-doc .w-tagk { display: none; }
@@ -191,6 +210,13 @@ html:not(.op-js) #cmx .kx .stw .w-ctl { display: none; }
 #cmx .kx .stw .w-wk .w-doc, #cmx .kx .stw .w-wk .w-bub { font-size: 16px; padding: 14px 16px; }
 #cmx .kx .stw .w-drape { width: 220px; height: 190px; }
 #cmx .kx .stw .w-hl li { width: 270px; font-size: 16px; padding: 16px 18px; }
+#cmx .kx .stw .w-tst { margin: 0; gap: 14px; }
+#cmx .kx .stw .w-tst > div { padding: 22px 26px; border-radius: 20px; }
+#cmx .kx .stw .w-tst small { font-size: 14px; }
+#cmx .kx .stw .w-tst b { font-size: 25px; }
+#cmx .kx .stw .w-tst__a i { height: 8px; margin-top: 14px; }
+#cmx .kx .stw .w-tst p { gap: 8px; margin-top: 12px; }
+#cmx .kx .stw .w-tst p span { padding: 7px 14px; font-size: 16px; }
 #cmx .kx .stw .w-wk--ink .w-recq { font-size: 24px; }
 #cmx .kx .stw .w-wk--ink .w-wave { height: 60px; }
 #cmx .kx .stw .w-book { padding: 34px; }
@@ -200,6 +226,14 @@ html:not(.op-js) #cmx .kx .stw .w-ctl { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
 .op-js #cmx .kx .stw .w-wk:not(.on) .w-bub, .op-js #cmx .kx .stw .w-wk:not(.on) .w-doc--new, .op-js #cmx .kx .stw .w-wk:not(.on) .w-book li { opacity: 1; }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+#cmx .kx .stw .w-wk .w-tst { gap: 10px; }
+#cmx .kx .stw .w-wk .w-tst > div { padding: 14px 18px; }
+#cmx .kx .stw .w-wk .w-tst b { font-size: 20px; }
+#cmx .kx .stw .w-wk .w-tst__a i { margin-top: 10px; }
+#cmx .kx .stw .w-wk .w-tst p { gap: 5px; margin-top: 8px; }
+#cmx .kx .stw .w-wk .w-tst p span { padding: 5px 9px; font-size: 13.5px; }
 }
 
 #cmx .kx .stw .w-st { margin-top: 32px; }
@@ -220,4 +254,5 @@ html:not(.op-js) #cmx .kx .stw .w-ctl { display: none; }
 @keyframes w-set { from { transform: translateY(46px) scale(.93); } to { transform: none; } }
 @keyframes w-rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 @keyframes w-radar { from { transform: scale(0); } to { transform: none; } }
+@keyframes w-tst { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes w-hl { to { transform: translateX(-50%); } }

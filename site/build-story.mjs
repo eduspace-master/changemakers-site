@@ -9,7 +9,7 @@ const rd = f => fs.readFileSync(path.join(open, f), 'utf8');
 
 /* ---------- css ---------- */
 const css = rd('open.css').replace(/\/\*[\s\S]*?\*\//g, '');
-const want = /\.w-(st|tabs?|stage|wks?|wk__\w+|wk--\w+|ctl|resume|arrow|big|tbars|radar|radar__v|words|doc|doc--new|bub|drape|drape__\w|tone|rec|recq|recbox|wave|book|ba__k|hl|tagk)(?![\w-])/;
+const want = /\.w-(st|tabs?|stage|wks?|wk__\w+|wk--\w+|ctl|resume|arrow|big|tbars|radar|radar__v|words|doc|doc--new|bub|drape|drape__\w|tone|rec|recq|recbox|wave|tst|tst__\w|book|ba__k|hl|tagk)(?![\w-])/;
 const skip = /\.w-(scene|phones?|story|app|weeks|take|src|out|guide|mk\w*)(?![\w-])|^\.op[ >]/;
 const parse = t => { const out = []; let i = 0; while (i < t.length) { const o = t.indexOf('{', i); if (o < 0) break; const sel = t.slice(i, o).trim(); let d = 1, k = o + 1; while (d && k < t.length) { if (t[k] === '{') d++; if (t[k] === '}') d--; k++; } out.push([sel, t.slice(o + 1, k - 1)]); i = k; } return out; };
 const P = '#cmx .kx .stw';
