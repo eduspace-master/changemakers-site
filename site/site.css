@@ -1,0 +1,138 @@
+/* changemakers.to shared design rules (DESIGN.md v3) on top of cmx.css and the page styles.
+   Loaded once from the common code, after everything else. Layouts and motion of the pages stay as they are. */
+
+/* 1. colour: one electric blue, ink instead of navy, no cyan */
+body #cmx { --blue: #1745FF; --ink: #111318; --navy: #111318; --muted: #5F6572; }
+body #cmx .kx { --b: #1745FF; --bs: #E6ECFF; --i: #111318; --i2: #3A3F48; --m: #5F6572; --l: #E6E3DA; --l2: #EFEDE6; --g: linear-gradient(100deg, #1745FF, #2A6BFF); --gt: linear-gradient(100deg, #1745FF, #2A9BFF); }
+body #cmx .kx .kh2 span { color: #7A808C; }
+body #cmx .kx .kend .kh2 span, body #cmx .kx .kwave .kh2 span { color: rgba(255,255,255,.78); }
+body #cmx .kx .ksurf .kh1 { font-size: 64px; }
+body #cmx .kx .ksurf { background: #1745FF; }
+body #cmx .kx .ksurf .kh1 span, body #cmx .kx .kpil-ai .kpil-big { color: #fff; }
+body #cmx .kx .kpil .kpil-img, body #cmx .kx .kend { background-color: #1745FF; }
+body #cmx .kx .kpil .kpil-img { background: linear-gradient(160deg, #3D6DFF, #1745FF 60%); }
+body #cmx .kx .km { --c: #111318; } body #cmx .kx .ko { --c: #2A6BFF; }
+body #cmx .kx .kpm-cls > div:nth-child(3) { background: #3D6DFF; }
+body #cmx .kx :is(.kjr.khl, .kfx-r, .kme) { background: #111318; }
+body #cmx .kx :is(.kstr .kstr-on small, .kwhy2 em, .kplan li.kon em, .konoff .kon2 em, .kwave-l b, .ktrk .ktrk-x a) { color: #B9C9FF; }
+body #cmx .kx :is(.kamt-s b, .kpg-price small, .kprice .kdisc b) { color: #1745FF; }
+
+/* 2. type: heavier, tighter titles; no body text under 15px, no label under 12.5px */
+body #cmx .kx .kh1 { font-weight: 800; } body #cmx .kx .kh2 { font-weight: 800; }
+body #cmx .kx h3 { font-weight: 800; }
+body #cmx .kx .kbt { font-weight: 800; border-radius: 14px; min-height: 56px; }
+body #cmx .kx .kbt.kp { background: #1745FF; box-shadow: 0 14px 28px -14px rgba(23,69,255,.75); }
+body #cmx .kx .kbt.kp:hover { background: #0F33D6; }
+body #cmx .kx .kbt.kd { background: #1745FF; }
+body #cmx .kx .kmini-nav a { min-height: 44px; display: inline-flex; align-items: center; font-size: 15px; }
+body #cmx .kx .kcrumb { font-size: 14px; }
+
+/* 3. header: English wordmark, larger menu */
+#cmx .brand .op-mark { font-family: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', sans-serif; font-size: 25px; font-weight: 800; letter-spacing: -0.06em; line-height: 1; color: #111318; }
+#cmx .brand .op-mark span { font-size: 10px; vertical-align: top; margin-left: 2px; letter-spacing: 0; }
+body #cmx .site-header .nav { gap: clamp(20px, 2.3vw, 38px); }
+body #cmx .site-header .nav a { font-size: 18px; font-weight: 750; letter-spacing: -0.03em; padding: 12px 0; white-space: nowrap; }
+body #cmx .hd-r .acct { gap: 14px; } body #cmx .hd-r .acct a { font-size: 15px; white-space: nowrap; }
+body #cmx .nav-sub { font-size: 17px; font-weight: 750; letter-spacing: -0.03em; border: 0; padding: 12px 0; }
+body #cmx .nav-cta { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 14px !important; font-size: 17px; font-weight: 800; letter-spacing: -0.03em; }
+body #cmx .nav-cta:hover { background: #0F33D6 !important; }
+body #cmx .menu-btn { min-height: 46px; padding: 0 18px; border-radius: 12px; font-size: 17px; font-weight: 800; letter-spacing: -0.02em; align-items: center; }
+body #cmx .mobile-nav a { font-size: 24px; font-weight: 800; letter-spacing: -0.04em; padding: 18px 0; }
+body #cmx .mobile-nav .tag11 { font-size: 13px; padding: 5px 9px; border-radius: 99px; }
+body #cmx .announce { font-size: 15px; } body #cmx .announce b { font-weight: 750; } body #cmx .announce > span { font-size: 15px !important; }
+body #cmx .announce a { font-size: 15px; }
+@media (min-width: 1101px) and (max-width: 1360px) { body #cmx .hd-r .acct, body #cmx .brand small { display: none; } body #cmx .site-header .nav a { font-size: 17px; } }
+
+/* 4. one action: the floating "recruit" pill goes, and on phones Kakao sits beside the main button instead of on it */
+#cmx-consult-btn { display: none !important; }
+body #cmx .mbar { gap: 10px; padding-top: 8px; padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px)); background: rgba(255,255,255,.95) !important; border-top: 1px solid rgba(17,19,24,.06); }
+body #cmx .mbar a { min-height: 56px; padding: 0 12px; border-radius: 14px !important; font-size: 17px; font-weight: 800; letter-spacing: -0.02em; display: inline-flex; align-items: center; justify-content: center; }
+body #cmx .mbar .cmx-kk { flex: 0 0 56px; padding: 0; background: #FEE500; color: #191600; border: 0; } body #cmx .mbar .cmx-kk svg { width: 26px; height: 26px; }
+@media (max-width: 760px) {
+  body:has(#cmx .mbar) #cmx-kakao-btn { display: none !important; }
+  body.shop_view #cmx-kakao-btn { bottom: 92px; }
+}
+
+/* 5. /apply: three products, one way of showing a price */
+#cmx .kx .ap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 8px; }
+#cmx .kx .ap-c { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 40px; border-radius: 34px; background: #fff; box-shadow: 0 30px 60px -44px rgba(17,19,24,.4); }
+#cmx .kx .ap-h { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+#cmx .kx .ap-h small { display: block; font-size: 16px; font-weight: 800; color: #1745FF; } #cmx .kx .ap-h h2 { margin-top: 4px; font-size: 44px; line-height: 1.15; font-weight: 800; letter-spacing: -0.055em; }
+#cmx .kx .ap-tag { font-size: 15px; font-weight: 800; padding: 9px 14px; border-radius: 99px; background: #DCE5FF; color: #1745FF; }
+#cmx .kx .ap-2 { display: grid; grid-template-columns: 1.45fr 1fr; gap: 16px; }
+#cmx .kx .ap-o { display: flex; flex-direction: column; gap: 18px; padding: 28px; border-radius: 26px; background: #F6F5F1; }
+#cmx .kx .ap-o h3 { font-size: 22px; letter-spacing: -0.04em; } #cmx .kx .ap-o .kbt { margin-top: auto; width: 100%; }
+#cmx .kx .ap-pay { display: grid; gap: 10px; }
+#cmx .kx .ap-main { padding: 22px 24px; border-radius: 22px; background: linear-gradient(160deg, #3D6DFF, #1745FF 60%); color: #fff; }
+#cmx .kx .ap-main small, #cmx .kx .ap-on small { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 800; } #cmx .kx .ap-main em { font-style: normal; font-size: 13.5px; padding: 4px 10px; border-radius: 99px; background: #fff; color: #1745FF; }
+#cmx .kx .ap-n { margin-top: 8px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; font-size: 60px; line-height: 1; font-weight: 800; letter-spacing: -0.06em; } #cmx .kx .ap-n i { font-style: normal; font-size: .46em; letter-spacing: -0.03em; margin-left: -6px; } #cmx .kx .ap-n s { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; opacity: .7; }
+#cmx .kx .ap-sub { font-size: 15px; margin-top: 8px !important; opacity: .9; }
+#cmx .kx .ap-split { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 16px 22px; border-radius: 18px; background: #fff; font-size: 16px; font-weight: 700; } #cmx .kx .ap-split b { font-size: 22px; font-weight: 800; letter-spacing: -0.04em; } #cmx .kx .ap-split span { color: #5F6572; font-weight: 600; font-size: 15px; margin-left: 6px; }
+#cmx .kx .ap-l { display: grid; gap: 9px; margin: 0; padding: 0; list-style: none; } #cmx .kx .ap-l li { position: relative; padding-left: 26px; font-size: 16px; line-height: 1.5; color: #3A3F48; } #cmx .kx .ap-l li::before { content: "✓"; position: absolute; left: 2px; color: #1745FF; font-weight: 800; }
+#cmx .kx .ap-t { min-width: 0; border-collapse: separate; border-spacing: 10px; margin: -10px; width: calc(100% + 20px); table-layout: fixed; }
+#cmx .kx .ap-t :is(th, td) { border: 0; vertical-align: middle; width: auto; letter-spacing: -0.02em; } #cmx .kx .ap-t th { font-size: 16px; font-weight: 800; padding: 4px; text-align: center; color: #111318; } #cmx .kx .ap-t tbody th { text-align: left; font-size: 20px; } #cmx .kx .ap-t td { padding: 0; }
+#cmx .kx .ap-t label { position: relative; display: grid; place-items: center; min-height: 84px; border-radius: 18px; background: #F6F5F1; box-shadow: inset 0 0 0 1px #E6E3DA; cursor: pointer; font-size: 30px; font-weight: 800; letter-spacing: -0.05em; transition: background-color .2s ease, color .2s ease; }
+#cmx .kx .ap-t label:hover { background: #DCE5FF; } #cmx .kx .ap-t input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+#cmx .kx .ap-t label:has(input:checked) { background: #111318; color: #fff; box-shadow: none; } #cmx .kx .ap-t label:has(input:focus-visible) { outline: 3px solid #1745FF; outline-offset: 3px; }
+#cmx .kx .ap-f { display: flex; justify-content: space-between; align-items: center; gap: 24px; } #cmx .kx .ap-f .kbt { flex: 0 0 320px; } #cmx .kx .ap-note { font-size: 14px; color: #5F6572; }
+#cmx .kx .ap-add { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center; } #cmx .kx .ap-add .ap-p { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } #cmx .kx .ap-add .ap-p > div { padding: 20px; border-radius: 20px; background: #F6F5F1; } #cmx .kx .ap-add .ap-p > div + div { background: #DCE5FF; color: #1745FF; } #cmx .kx .ap-add .ap-p small { font-size: 14px; font-weight: 800; } #cmx .kx .ap-add .ap-n { font-size: 42px; } #cmx .kx .ap-add .ap-n s { font-size: 15px; }
+
+/* /hello: the Imweb section had side padding that left a white strip; the form is named and comes up early on phones */
+.section_wrap:has(> main #cmx #kfm) { padding: 0 !important; } .section_wrap > main > .inside:has(#cmx #kfm) { padding: 0 !important; max-width: none !important; }
+#cmx .kx .kfh { margin: 0 0 16px; font-size: 24px; font-weight: 800; letter-spacing: -0.045em; line-height: 1.2; }
+body #cmx .marq-sea { background-color: #1745FF; } .cmxgf .gf-mark, .cmxgf { color: #111318 !important; }
+
+/* rotating first line on the home page */
+#cmx .kx .krot { display: grid; } #cmx .kx .krot > span { grid-area: 1 / 1; opacity: 0; transform: translateY(26px); transition: opacity .55s ease, transform .7s cubic-bezier(.22,1,.36,1); } #cmx .kx .krot > .on { opacity: 1; transform: none; } #cmx .kx .krot > .off { opacity: 0; transform: translateY(-26px); }
+/* a worry and its answer */
+#cmx .kx .knd { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 40px 0 0; padding: 0; list-style: none; }
+#cmx .kx .knd li { display: flex; flex-direction: column; gap: 18px; padding: 28px; border-radius: 26px; background: #fff; box-shadow: 0 24px 50px -42px rgba(17,19,24,.4); }
+#cmx .kx .knd p { font-size: 21px; line-height: 1.4; font-weight: 800; letter-spacing: -0.04em; word-break: keep-all; color: #111318; margin: 0; }
+#cmx .kx .knd b { margin-top: auto; display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-radius: 16px; background: #E6ECFF; color: #1745FF; font-size: 17px; font-weight: 800; letter-spacing: -0.03em; } #cmx .kx .knd b::before { content: "→"; }
+#cmx .kx .knd--p li { padding: 24px 28px; flex-direction: row; align-items: center; } #cmx .kx .knd--p li::before { content: "✓"; flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #1745FF; color: #fff; font-weight: 800; } #cmx .kx .knd--p p { font-size: 19px; }
+#cmx .kx .k3.k4 { grid-template-columns: repeat(4, 1fr); } #cmx .kx .k3.k4 h3 { font-size: 21px; }
+
+/* price line inside the sign-up box on the program pages */
+#cmx .kx .kjoin .kfee { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 16px !important; font-size: 16px; font-weight: 700; color: #fff; opacity: 1; } #cmx .kx .kjoin .kfee b { font-size: 24px; font-weight: 800; letter-spacing: -0.04em; margin: 0 4px; }
+
+@media (max-width: 1100px) { #cmx .kx .k3.k4 { grid-template-columns: 1fr 1fr; } #cmx .kx .ap-2, #cmx .kx .ap-add { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 760px) {
+  #cmx .brand .op-mark { font-size: 22px; }
+  body #cmx .kx .kh2, body #cmx .kx .kend .kh2 { font-size: 30px; }
+  body #cmx .kx .ksub .kh1, body #cmx .kx .kh1 { font-size: 40px; } body #cmx .kx .ksurf .kh1 { font-size: 38px; } #cmx .kx .knd, #cmx .kx .k3.k4 { grid-template-columns: 1fr; gap: 10px; } #cmx .kx .knd { margin-top: 26px; } #cmx .kx .knd li { padding: 20px 18px 14px; gap: 14px; border-radius: 22px; } #cmx .kx .knd p { font-size: 18px; } #cmx .kx .knd b { font-size: 16px; padding: 12px 14px; } #cmx .kx .knd--p li { padding: 16px; } #cmx .kx .knd--p p { font-size: 16.5px; }
+  body #cmx .announce { padding-top: 12px; padding-bottom: 12px; font-size: 14.5px; } body #cmx .announce a { font-size: 14px; }
+  #cmx .kx .kgets3 { gap: 0; margin-top: 14px; } #cmx .kx .kgets3 li { padding: 7px 0; border: 0; background: none; align-items: center; } #cmx .kx .kgets3 li span, #cmx .kx .kfx-side .kfree, #cmx .kx .kfx-side .knote { display: none; } #cmx .kx .kgets3 li > b { width: 26px; height: 26px; font-size: 13px; }
+  #cmx .kx .ap { gap: 16px; } #cmx .kx .ap-c { padding: 26px 16px 16px; border-radius: 28px; gap: 18px; } #cmx .kx .ap-h { padding: 0 4px; } #cmx .kx .ap-h h2 { font-size: 30px; } #cmx .kx .ap-h small { font-size: 15px; }
+  #cmx .kx .ap-tag { font-size: 14px; padding: 7px 12px; }
+  #cmx .kx .ap-o { padding: 18px 14px 14px; border-radius: 22px; gap: 16px; } #cmx .kx .ap-o h3 { font-size: 20px; padding: 0 4px; } #cmx .kx .ap-main { padding: 18px; } #cmx .kx .ap-n { font-size: 52px; } #cmx .kx .ap-split { padding: 14px 16px; } #cmx .kx .ap-split b { font-size: 20px; }
+  #cmx .kx .ap-t { border-spacing: 6px; margin: -6px; width: calc(100% + 12px); } #cmx .kx .ap-t thead th:first-child, #cmx .kx .ap-t tbody th { width: 74px; } #cmx .kx .ap-t th { font-size: 14.5px; } #cmx .kx .ap-t tbody th { font-size: 15.5px; } #cmx .kx .ap-t label { min-height: 70px; font-size: 23px; border-radius: 16px; }
+  #cmx .kx .ap-f { display: grid; gap: 16px; } #cmx .kx .ap-f .kbt { width: 100%; } #cmx .kx .ap-add .ap-n { font-size: 34px; } #cmx .kx .ap-add .ap-p > div { padding: 16px 14px; }
+}
+
+/* page-top text always sits above the blue glow */
+#cmx .kx .ksub .kw > :not(.kaur), #cmx .kx .ksub > :not(.kaur) { position: relative; z-index: 1; }
+body #cmx .kx section.ksub > .kw:has(> .kaur) { position: static; } body #cmx .kx section.ksub:has(> .kw > .kaur) { overflow: clip; }
+body #cmx .kx .kaur { -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
+/* reviews: picture, name, one title */
+body #cmx .kx .stories .story .exc, body #cmx .kx .conf .txt > p { display: none; }
+
+/* people: the two who meet you every week stand large, the advisors follow; "더 읽어보기" opens the story where it is */
+#cmx .kx .mns { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 28px; }
+#cmx .kx .mn { scroll-margin-top: 150px; } #cmx .kx .mn-top { display: grid; grid-template-columns: 250px 1fr; gap: 24px; align-items: end; }
+#cmx .kx .mn-ph { position: relative; aspect-ratio: 5 / 6; } #cmx .kx .mn-ph::before { content: ""; position: absolute; inset: 14% -4% 0; border-radius: 50%; background: radial-gradient(circle, rgba(23,69,255,.2), rgba(23,69,255,0) 68%); } #cmx .kx .mn-ph img { position: relative; display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(#000 80%, transparent); mask-image: linear-gradient(#000 80%, transparent); }
+#cmx .kx .mn-t { padding-bottom: 22px; } #cmx .kx .av-t small { font-size: 16px; font-weight: 800; color: #1745FF; } #cmx .kx .mn-t small { display: block; font-size: 30px; line-height: 1.2; font-weight: 800; letter-spacing: -.05em; background: linear-gradient(100deg, #1745FF, #2A9BFF); -webkit-background-clip: text; background-clip: text; color: transparent; } #cmx .kx .mn-t h3 { margin: 6px 0 0; font-size: 22px; letter-spacing: -.035em; } #cmx .kx .mn-t h3 i { margin-left: 4px; font-style: normal; font-size: 13px; font-weight: 700; letter-spacing: 0; color: #5F6572; }
+#cmx .kx .mn-q { margin: 14px 0 0; font-size: 18px; line-height: 1.5; font-weight: 800; letter-spacing: -.035em; color: #111318; word-break: keep-all; } #cmx .kx .mn-t .mn-q { padding-left: 14px; border-left: 3px solid #1745FF; }
+#cmx .kx .mn-b { padding-top: 22px; border-top: 1px solid #DEDBD2; } #cmx .kx .mn-b > p { margin: 0 0 12px; font-size: 16.5px; line-height: 1.75; color: #3A3F48; word-break: keep-all; } #cmx .kx .mn-b strong { color: #111318; font-weight: 800; } #cmx .kx .mn-b ul, #cmx .kx .mn-b .rd-b ul { display: grid; gap: 8px; margin: 16px 0 0; padding: 0; border: 0; list-style: none; font-size: 15px; line-height: 1.5; color: #5F6572; } #cmx .kx .mn-b .rd-b ul { margin-top: 8px; } #cmx .kx .mn-b li { position: relative; padding-left: 14px; word-break: keep-all; } #cmx .kx .mn-b li::before { content: ""; position: absolute; left: 0; top: .6em; width: 5px; height: 5px; border-radius: 50%; background: #1745FF; }
+#cmx .kx .avs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 40px; align-items: stretch; }
+#cmx .kx .av { display: flex; flex-direction: column; padding: 28px 24px 18px; border-radius: 28px; background: #fff; box-shadow: 0 24px 50px -42px rgba(17,19,24,.45); scroll-margin-top: 150px; } #cmx .kx .av-ph { width: 112px; height: 112px; border-radius: 50%; overflow: hidden; background: #E6ECFF; } #cmx .kx .av-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#cmx .kx .av-t { margin-top: 18px; } #cmx .kx .av-t small { font-size: 13.5px; } #cmx .kx .av-t h3 { margin: 2px 0 0; font-size: 25px; letter-spacing: -.04em; } #cmx .kx .av-h { margin: 12px 0 0; font-size: 17px; line-height: 1.45; font-weight: 800; letter-spacing: -.035em; word-break: keep-all; } #cmx .kx .av-s { margin: 6px 0 0; font-size: 14.5px; line-height: 1.5; color: #5F6572; word-break: keep-all; } #cmx .kx .av .rd { margin-top: auto; }
+#cmx .kx .av:has(.rd[open]) { grid-column: 1 / -1; display: grid; grid-template-columns: 260px 1fr; grid-template-rows: auto 1fr; column-gap: 40px; padding: 36px 40px; } #cmx .kx .av:has(.rd[open]) .rd { grid-column: 2; grid-row: 1 / span 2; margin: 0; display: flex; flex-direction: column-reverse; } #cmx .kx .av .mn-q { margin-top: 0; font-size: 21px; color: #1745FF; }
+#cmx .kx .rd summary { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; margin-top: 12px; list-style: none; cursor: pointer; font-size: 16px; font-weight: 800; color: #1745FF; } #cmx .kx .rd summary::-webkit-details-marker { display: none; } #cmx .kx .rd summary::after { content: "+"; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #E6ECFF; font-size: 18px; line-height: 1; transition: transform .3s cubic-bezier(.22,1,.36,1); } #cmx .kx .rd[open] summary::after { transform: rotate(45deg); } #cmx .kx .rd .o, #cmx .kx .rd[open] .c { display: none; } #cmx .kx .rd[open] .o { display: inline; } #cmx .kx .rd summary:focus-visible { outline: 3px solid #1745FF; outline-offset: 3px; border-radius: 8px; }
+#cmx .kx .rd-b { animation: rd-in .5s cubic-bezier(.22,1,.36,1) both; } @keyframes rd-in { from { opacity: 0; transform: translateY(14px); } } #cmx .kx .rd-b > p:not(.mn-q) { margin: 12px 0 0; font-size: 16px; line-height: 1.75; color: #3A3F48; word-break: keep-all; } #cmx .kx .rd-b strong { color: #111318; font-weight: 750; } #cmx .kx .rd-b ul { margin: 18px 0 0; padding: 16px 0 0; border-top: 1px solid #E6E3DA; list-style: none; display: grid; gap: 7px; font-size: 14.5px; line-height: 1.5; color: #5F6572; }
+#cmx .kx .kmv .kv .rd summary { color: #fff; } #cmx .kx .kmv .kv .rd summary::after { background: rgba(255,255,255,.22); } #cmx .kx .kmv .kv .rd-b > p { color: rgba(255,255,255,.9); }
+#cmx .kx .pp-l { margin: 48px 0 14px; font-size: 19px; font-weight: 800; letter-spacing: -.03em; } #cmx .kx .pp-l + .kex { margin-top: 0; }
+@media (max-width: 1100px) { #cmx .kx .avs { grid-template-columns: 1fr 1fr; } #cmx .kx .mns { gap: 40px; } #cmx .kx .mn-top { grid-template-columns: 170px 1fr; gap: 16px; } #cmx .kx .mn-t small { font-size: 23px; } #cmx .kx .mn-q { font-size: 16px; } }
+@media (max-width: 760px) {
+  #cmx .kx .mns { grid-template-columns: minmax(0, 1fr); gap: 48px; margin-top: 20px; } #cmx .kx .mn-top { grid-template-columns: 158px minmax(0, 1fr); gap: 12px; } #cmx .kx .mn-t { padding-bottom: 14px; } #cmx .kx .mn-t small { font-size: 22px; } #cmx .kx .mn-t h3 { font-size: 19px; } #cmx .kx .mn-t h3 i { display: none; } #cmx .kx .mn-q { margin-top: 10px; font-size: 15.5px; } #cmx .kx .mn-t .mn-q { padding-left: 11px; } #cmx .kx .mn-b { padding-top: 18px; } #cmx .kx .mn-b > p { font-size: 16px; }
+  #cmx .kx .avs { grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 26px; } #cmx .kx .av, #cmx .kx .av:has(.rd[open]) { display: grid; grid-template-columns: 84px minmax(0, 1fr); grid-template-rows: none; column-gap: 16px; padding: 20px 18px 8px; } #cmx .kx .av-ph { width: 84px; height: 84px; } #cmx .kx .av-t { margin: 0; } #cmx .kx .av-t h3 { font-size: 22px; } #cmx .kx .av-h { margin-top: 6px; font-size: 16px; } #cmx .kx .av .rd, #cmx .kx .av:has(.rd[open]) .rd { grid-column: 1 / -1; grid-row: auto; display: block; } #cmx .kx .av .mn-q { margin-top: 8px; font-size: 18px; }
+}

@@ -1,8 +1,7 @@
 /* /open final · page behaviour. Plain script, no libraries.
    The consult form's submit, its chips, the Google Form post and the Lead event stay in the page's
    existing footer code (it binds by id: kfm, kname, kphone, kmode, kday, kslot, kst, kprog, kmsg, kok,
-   kerr, ksend, kdone, ksum, kform). This file adds the entrance motion, the seven-week tabs, the program cards,
-   the short first form step and the phone bar. */
+   kerr, ksend, kdone, ksum, kform). This file adds the entrance motion, the seven-week tabs, the short first form step and the phone bar. */
 (function () {
   var page = document.querySelector('.op');
   if (!page) return;
@@ -54,8 +53,8 @@
     });
     mark($$('.w-consult__grid > div > .w-eyebrow, .w-consult__grid > div > .w-h2, .w-consult__grid > div > .w-p'), '', true);
     mark($$('.w-mk'), '', true);
-    mark([$('.w-tl7')], 'rv--s');
-    mark([$('.w-wks')], '');
+    mark([$('.w-tabs')], '');
+    mark([$('.w-stage')], 'rv--s');
     mark([$('.w-wks__nav')], '');
     $$('.w-marq').forEach(function (m, i) { mark([m], i % 2 ? 'rv--l' : 'rv--r'); });
     mark([$('.w-track')], 'rv--r');
@@ -89,112 +88,65 @@
     plays.forEach(function (el) { io.observe(el); });
   } else plays.forEach(playIn);
 
-  /* seven weeks: the wave draws in and the stops pop up; scrolling moves through the weeks
-     (a tap on a stop, the arrows or a swipe also work) */
-  var weeksStuck = function () { return false; };
+  /* seven weeks, told like a phone story: it plays by itself while on screen, a tap on the right goes on, on the
+     left goes back, holding a finger down waits, a week button jumps. The page's own scrolling is never touched. */
   var wk = $('#op-weeks');
   if (wk) {
-    var nodes = $$('.w-node', wk), panels = $$('.w-wk', wk), pos = $('.w-wks__pos b', wk), cur = 0, drapeIv = 0;
-    nodes.forEach(function (n, i) { n.style.setProperty('--i', i); });
-    if (io2) {
-      wk.classList.add('is-wait-wave');
-      var wio = new IntersectionObserver(function (es) {
-        if (es[0].isIntersecting) { wk.classList.remove('is-wait-wave'); wio.disconnect(); }
-      }, { threshold: 0.25 });
-      wio.observe($('.w-tl7', wk) || wk);
-    }
+    var st = $('.w-st', wk), stage = $('.w-stage', wk), cards = $$('.w-wk', wk), tabs = $$('.w-tab', wk), pp = $('.w-ctl__p', wk);
+    var cur = 0, seen = false, off = reduce, drapeIv = 0, prevT = 0;
     var drape = function (on) {
       clearInterval(drapeIv);
-      var c = $('.w-drape__c', wk), t = $$('.w-tone span', wk);
+      var c = $('.w-drape__c', wk), t = $$('.w-tone span', wk), k = 0;
       if (!c) return;
-      var cols = [['#E8A87C', 0], ['#C9533F', 0], ['#7BA7D9', 1], ['#E8B4C8', 1]], k = 0;
-      var set = function () { c.style.backgroundColor = cols[k][0]; t.forEach(function (x, j) { x.classList.toggle('on', j === cols[k][1]); }); };
-      k = 0; set();
-      if (on && !reduce) drapeIv = setInterval(function () { k = (k + 1) % cols.length; set(); }, 1300);
+      var cols = [['#E8A87C', 0], ['#C9533F', 0], ['#7BA7D9', 1], ['#E8B4C8', 1]];
+      var set = function () { c.style.backgroundColor = cols[k][0]; t.forEach(function (x, n) { x.classList.toggle('on', n === cols[k][1]); }); };
+      set();
+      if (on && !reduce) drapeIv = setInterval(function () { k = (k + 1) % cols.length; set(); }, 1100);
     };
-    var show = function (i, focus) {
-      i = (i + panels.length) % panels.length;
-      var dir = i >= cur ? 'in-next' : 'in-prev';
-      nodes.forEach(function (n, j) {
-        var on = j === i;
-        n.setAttribute('aria-selected', String(on)); n.tabIndex = on ? 0 : -1;
-        n.classList.toggle('done', j < i);
-      });
-      panels.forEach(function (p, j) {
-        p.hidden = j !== i; p.classList.remove('in-next', 'in-prev');
-        if (j === i && !reduce && i !== cur) { void p.offsetWidth; p.classList.add(dir); }
-      });
-      cur = i;
-      if (pos) pos.textContent = i + 1;
-      var p = panels[i];
-      $$('.w-count', p).forEach(function (c) { countUp(c, true); });
-      if (i === 5) timer($('.w-timer', p)); else clearInterval(tmr);
-      drape(i === 4);
-      if (focus) nodes[i].focus();
+    var auto = function () { st.classList.toggle('is-auto', seen && !off); st.classList.toggle('is-off', off); pp.setAttribute('aria-label', off ? '자동 넘김 시작' : '자동 넘김 멈추기'); };
+    var show = function (i, dir) {
+      i = (i + cards.length) % cards.length;
+      var was = cur; cur = i;
+      tabs.forEach(function (t, n) { if (n === i) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); t.classList.toggle('done', n < i); });
+      cards.forEach(function (c, n) { c.classList.remove('go', 'back', 'prev', 'on'); c.classList.toggle('cur', n === i); c.setAttribute('aria-hidden', String(n !== i)); });
+      stage.classList.toggle('on-ice', cards[i].classList.contains('w-wk--ice'));
+      if (was !== i && !reduce) {
+        var o = cards[was]; o.classList.add('prev'); clearTimeout(prevT); prevT = setTimeout(function () { o.classList.remove('prev'); }, 800);
+        void cards[i].offsetWidth; cards[i].classList.add(dir < 0 ? 'back' : 'go');
+      }
+      if (seen) play();
     };
-    /* scroll mode: the stage holds on screen and each stretch of scrolling moves to the next week.
-       Only when the whole stage fits the screen; otherwise it stays as tap-and-swipe tabs. */
-    var pin = $('.w-pin', wk), stage = $('.w-stage', wk), pinned = false, stepPx = 0, topOff = 0;
-    var navH = function () { var h = $('#cmx .site-header'); return h ? h.getBoundingClientRect().height : 72; };
-    var onScroll = function () {
-      if (!pinned) return;
-      var y = topOff - pin.getBoundingClientRect().top;
-      var k = Math.max(0, Math.min(panels.length - 1, Math.floor(y / stepPx)));
-      wk.style.setProperty('--wp', Math.max(0, Math.min(1, y / (stepPx * (panels.length - 1)))).toFixed(3));
-      if (k !== cur) show(k);
+    var play = function () {
+      var c = cards[cur]; void c.offsetWidth; c.classList.add('on');
+      $$('.w-count', c).forEach(function (n) { countUp(n, true); });
+      if ($('.w-timer', c)) timer($('.w-timer', c)); else clearInterval(tmr);
+      drape(!!$('.w-drape', c));
     };
-    var layout = function () {
-      if (!pin || !stage) return;
-      wk.classList.remove('is-pin'); pin.style.height = ''; stage.style.top = ''; pinned = false;
-      if (reduce) return;
-      wk.classList.add('is-pin');
-      var sh = stage.offsetHeight, nh = Math.round(navH());
-      if (sh + nh + 16 > innerHeight) { wk.classList.remove('is-pin'); return; }
-      pinned = true;
-      topOff = nh + Math.max(8, Math.round((innerHeight - nh - sh) / 2));
-      stage.style.top = topOff + 'px';
-      stepPx = Math.max(240, Math.round(innerHeight * 0.45));
-      pin.style.height = (sh + stepPx * (panels.length - 1) + Math.round(stepPx * 0.7)) + 'px';
-      onScroll();
-    };
-    weeksStuck = function () {
-      if (!pinned) return false;
-      var r = pin.getBoundingClientRect();
-      return r.top <= topOff + 1 && r.bottom >= stage.offsetHeight + topOff - 1;
-    };
-    var go = function (i, focus) {
-      i = Math.max(0, Math.min(panels.length - 1, i));
-      if (pinned) {
-        var top = pin.getBoundingClientRect().top + scrollY - topOff + i * stepPx + 4;
-        scrollTo({ top: top, behavior: 'smooth' });
-        if (focus) nodes[i].focus({ preventScroll: true });
-      } else show(i, focus);
-    };
-    var tk2 = 0;
-    addEventListener('scroll', function () { if (!tk2) tk2 = requestAnimationFrame(function () { tk2 = 0; onScroll(); }); }, { passive: true });
-    var rz = 0;
-    addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(layout, 150); });
-    if (document.readyState === 'complete') layout(); else addEventListener('load', layout);
-    layout();
-
-    nodes.forEach(function (n, i) {
-      n.addEventListener('click', function () { go(i); });
-      n.addEventListener('keydown', function (e) {
-        var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!k) return;
-        e.preventDefault(); go(cur + k, true);
-      });
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { if (i !== cur) show(i, i - cur); });
+      $('i', t).addEventListener('animationend', function () { if (i === cur && !off) show(cur + 1, 1); });
     });
-    $$('.w-arr', wk).forEach(function (b) { b.addEventListener('click', function () { show(cur + (+b.dataset.step)); }); });
-    var box = $('.w-wks', wk), x0 = null, y0 = 0;
-    if (box) {
-      box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
-      box.addEventListener('touchend', function (e) {
-        if (x0 === null) return;
-        var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
-        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) go(cur + (dx < 0 ? 1 : -1));
-      }, { passive: true });
-    }
-    nodes.forEach(function (n, j) { n.tabIndex = j === 0 ? 0 : -1; });
+    $$('.w-ctl [data-step]', wk).forEach(function (b) { b.addEventListener('click', function () { show(cur + (+b.dataset.step), +b.dataset.step); }); });
+    pp.addEventListener('click', function () { off = !off; auto(); });
+    /* tap, swipe or hold on the scene itself */
+    var row = $('.w-wks', wk), x0 = 0, y0 = 0, t0 = 0, down = false;
+    var hold = function (v) { st.classList.toggle('is-hold', v); };
+    row.addEventListener('pointerdown', function (e) { if (e.button) return; down = true; x0 = e.clientX; y0 = e.clientY; t0 = Date.now(); hold(true); });
+    addEventListener('pointercancel', function () { down = false; hold(false); });
+    addEventListener('pointerup', function (e) {
+      if (!down) return; down = false; hold(false);
+      var dx = e.clientX - x0, dy = e.clientY - y0, r = row.getBoundingClientRect();
+      if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy)) return show(cur + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+      if (Math.abs(dx) < 10 && Math.abs(dy) < 10 && Date.now() - t0 < 450) { var back = x0 - r.left < r.width * 0.3; show(cur + (back ? -1 : 1), back ? -1 : 1); }
+    });
+    show(0, 1); auto();
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        var on = es[0].isIntersecting;
+        if (on && !seen) { seen = true; play(); auto(); }
+        hold(!on);
+      }, { threshold: 0.45 }).observe(stage);
+    } else { seen = true; play(); auto(); }
   }
 
   /* results band: pause button */
@@ -206,21 +158,6 @@
       pb.setAttribute('aria-pressed', String(on)); pb.textContent = on ? '재생' : '멈추기';
     });
   }
-
-  /* two programs: tap a card to open what it is, when it starts, online or offline, and the fee */
-  var openCard = function (h, open, scroll) {
-    var b = document.getElementById(h.getAttribute('aria-controls')); if (!b) return;
-    h.setAttribute('aria-expanded', String(open)); b.hidden = !open;
-    if (open && !reduce) { b.classList.remove('in'); void b.offsetWidth; b.classList.add('in'); }
-    if (open && scroll) {
-      var top = h.getBoundingClientRect().top;
-      if (top < 64 || top > innerHeight * .6) scrollTo({ top: scrollY + top - 76, behavior: reduce ? 'auto' : 'smooth' });
-    }
-  };
-  $$('.w-pc__h').forEach(function (h) {
-    h.addEventListener('click', function () { openCard(h, h.getAttribute('aria-expanded') !== 'true', true); });
-  });
-  if (/[?&]p=prime/.test(location.search) || location.hash === '#prime') { var ph = $('.w-pc--prime .w-pc__h'); ph && openCard(ph, true); }
 
   /* interviews: the poster turns into the player where it stands; dots follow the swipe */
   $$('.w-play').forEach(function (b) {
@@ -249,7 +186,7 @@
 
   /* consult form, step 1: name, phone and course first; the rest opens after */
   var chipName = {
-    '커리어서프클럽 대학생반 (월)': '대학생반 (월)', '커리어서프클럽 새내기 신입반 (화)': '신입반 (화)',
+    '커리어서프클럽 대학생반 (월)': '대학생반 (월)', '커리어서프클럽 새내기 신입반 (화)': '신입 취업반 (화)',
     '커리어서프클럽 온라인반 (목)': '온라인반 (목)', '프라임클럽 1:1 신입 취업': '프라임클럽 신입',
     '프라임클럽 1:1 경력 이직': '프라임클럽 이직', '아직 모르겠어요, 상담에서 정할게요': '아직 모르겠어요'
   };
@@ -272,11 +209,11 @@
     var kp = $('#kprog'); kp && kp.addEventListener('click', function () { ferr('kprog'); });
   }
 
-  /* phone bar: away while the hero's own button, the form, or the held seven-week stage is on screen */
+  /* phone bar: away while the hero's own button or the form is on screen */
   var bar = $('.op-bar'), heroCta = document.getElementById('op-hero-cta'), consult = document.getElementById('op-consult');
   if (bar) {
     var vis = function (el) { if (!el) return false; var r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; };
-    var f = 0, sync = function () { f = 0; bar.classList.toggle('is-away', vis(heroCta) || vis(consult) || weeksStuck()); };
+    var f = 0, sync = function () { f = 0; bar.classList.toggle('is-away', vis(heroCta) || vis(consult)); };
     addEventListener('scroll', function () { if (!f) f = requestAnimationFrame(sync); }, { passive: true });
     addEventListener('resize', sync);
     sync();
