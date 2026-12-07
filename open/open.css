@@ -780,3 +780,7 @@ html:not(.op-js) .w-wks { display: block; } html:not(.op-js) .w-ctl { display: n
   .op-js .w-phones.is-wait .w-bub, .op-js .w-phones.is-wait .w-doc--new { opacity: 1; transform: none; }
   .op-js .w-flow.is-wait::after { transform: none; } .op-js .w-flow.is-wait li b { transform: none; opacity: 1; }
 }
+
+/* set outright, because Imweb has its own values for these */
+.op .w-res__t, .op .w-form__h h3, .op .kdone h3 { line-height: 1.35; }
+.op .kagree, .op .kagree span { font-weight: 400; } .op .op-field > label { margin-bottom: 0; }

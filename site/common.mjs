@@ -46,6 +46,9 @@ export function common(code, base) {
   ], 'shared');
   // the sitemap's /shop_view/221 address gets the same detail page as ?idx=221
   t = run(t, [["var m=location.search.match(/idx=(\\d+)/);if(!m)return;var D=", "var m=location.search.match(/idx=(\\d+)/)||location.pathname.match(/shop_view\\/(\\d+)/);if(!m)return;var D="]], 'shared');
+  // product pages: the shared styles follow cmx.css there too, and the detail page takes the same colours
+  if (base) t = run(t, [["changemakers-site@57e0811/cmx.css';document.head.appendChild(l);", `changemakers-site@57e0811/cmx.css';document.head.appendChild(l);var l2=document.createElement('link');l2.rel='stylesheet';l2.href='${base}site/site.css';document.head.appendChild(l2);`]], 'shared');
+  t = run(t, [['--bg:#F3EFE7;--ink:#0C1322;--blue:#2057f5', '--bg:#F6F5F1;--ink:#111318;--blue:#1745FF']], 'shared');
   const r = transform('common', t, base);
   return { code: r.code, miss: miss.concat(r.miss) };
 }
