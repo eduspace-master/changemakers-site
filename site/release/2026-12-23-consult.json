@@ -1,0 +1,282 @@
+{
+ "home": [
+  [
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\">",
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\"><a class=\"knv-a\" href=\"/apply\">수강신청</a>"
+  ],
+  [
+   "<a class=\"nav-sub\" href=\"/hello?v=online\">무료 커리어 진단</a><a class=\"nav-cta\" href=\"/apply\">프로그램 신청</a>",
+   "<a class=\"nav-sub\" href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden>",
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden><a class=\"knv-a\" href=\"/apply\">수강신청 <span class=\"tag11\">바로 신청</span></a><a href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<a href=\"/apply\">모든 프로그램 비교</a>",
+   ""
+  ],
+  [
+   "<a href=\"/hello?v=online\">무료 커리어 진단</a><a href=\"/login\" data-acct-m>",
+   "<a href=\"/hello?t=check\">무료 커리어 진단 <span class=\"tag11\">30분 무료</span></a><a href=\"/login\" data-acct-m>"
+  ],
+  [
+   "<a class=\"kbt kw1 kmg-on\" href=\"/shop_view/?idx=226\">1:1 전담 컨설팅 보기</a><a class=\"kbt kw1 kmg-off\" href=\"/shop_view/?idx=185\" hidden>1:1 전담 컨설팅 보기</a><a class=\"kop-l\" href=\"/hello?v=online&amp;p=prime\">무료 커리어 진단</a>",
+   "<a class=\"kbt kw1\" href=\"/apply\">수강신청하기</a><a class=\"kbt kw2\" href=\"/hello\" style=\"background:#fff!important;color:#1745FF!important;border:0!important\">상담신청</a>"
+  ],
+  [
+   "<h2 class=\"kh2\">나에게 맞는<br><span>취업 준비를 시작하세요.</span></h2>",
+   "<h2 class=\"kh2\">수강신청.<br><span>과정을 고르고 바로 시작하세요.</span></h2>"
+  ],
+  [
+   "<a class=\"kgo kgo--p kmg-on\" href=\"/shop_view/?idx=226\" data-rv><em>1:1 맞춤 컨설팅 · 상시 모집</em><strong>프라임클럽</strong><span class=\"kgo-d\">내 취업을 위한 나만의 전문가 팀.</span><span class=\"kgo-m\">정확한 진단 · 개인 맞춤 전략 · 전문가 집중 관리</span><span class=\"kgo-g\">프라임클럽 자세히 보기 <i aria-hidden=\"true\">→</i></span></a>",
+   "<a class=\"kgo kgo--p kmg-on\" href=\"/shop_view/?idx=226\" data-rv><em>1:1 맞춤 컨설팅 · 상시 모집</em><strong>프라임클럽</strong><span class=\"kgo-d\">내 취업을 위한 나만의 전문가 팀.</span><span class=\"kgo-m\">정확한 진단 · 개인 맞춤 전략 · 전문가 집중 관리</span><span class=\"kgo-g\">프라임클럽 신청하기 <i aria-hidden=\"true\">→</i></span></a>"
+  ],
+  [
+   "<a class=\"kgo kgo--p kmg-off\" href=\"/shop_view/?idx=185\" data-rv hidden><em>1:1 맞춤 컨설팅 · 상시 모집</em><strong>프라임클럽</strong><span class=\"kgo-d\">내 취업을 위한 나만의 전문가 팀.</span><span class=\"kgo-m\">정확한 진단 · 개인 맞춤 전략 · 전문가 집중 관리</span><span class=\"kgo-g\">프라임클럽 자세히 보기 <i aria-hidden=\"true\">→</i></span></a>",
+   "<a class=\"kgo kgo--p kmg-off\" href=\"/shop_view/?idx=185\" data-rv hidden><em>1:1 맞춤 컨설팅 · 상시 모집</em><strong>프라임클럽</strong><span class=\"kgo-d\">내 취업을 위한 나만의 전문가 팀.</span><span class=\"kgo-m\">정확한 진단 · 개인 맞춤 전략 · 전문가 집중 관리</span><span class=\"kgo-g\">프라임클럽 신청하기 <i aria-hidden=\"true\">→</i></span></a>"
+  ],
+  [
+   "<a class=\"kgo\" href=\"/shop_view/?idx=221\" data-rv style=\"--kd:.08s\"><em>4주 과정 · 7회 그룹 컨설팅 · 1월 11일 개강</em><strong>커리어서프클럽</strong><span class=\"kgo-d\">취업 준비도 함께하면 즐거울 수 있으니까.</span><span class=\"kgo-m\">분야별 전문가 · 함께하는 동료 · 체계적인 취업 준비</span><span class=\"kgo-g\">서프클럽 자세히 보기 <i aria-hidden=\"true\">→</i></span></a>",
+   "<a class=\"kgo\" href=\"/shop_view/?idx=221\" data-rv style=\"--kd:.08s\"><em>4주 과정 · 7회 그룹 컨설팅 · 1월 11일 개강</em><strong>커리어서프클럽</strong><span class=\"kgo-d\">취업 준비도 함께하면 즐거울 수 있으니까.</span><span class=\"kgo-m\">분야별 전문가 · 함께하는 동료 · 체계적인 취업 준비</span><span class=\"kgo-g\">서프클럽 신청하기 <i aria-hidden=\"true\">→</i></span></a>"
+  ],
+  [
+   "</section>\n  <section class=\"ks kshift\" id=\"shift\" aria-labelledby=\"kshh\">",
+   "<style>\nbody #cmx .kx .kask{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:16px;padding:30px 40px;border-radius:34px;background:#DCE5FF;color:#111318;text-decoration:none}\nbody #cmx .kx .kask b{display:block;font-size:26px;line-height:1.3;font-weight:800;letter-spacing:-.045em;word-break:keep-all}\nbody #cmx .kx .kask small{display:block;margin-top:6px;font-size:17px;line-height:1.55;color:#3A3F48;word-break:keep-all}\nbody #cmx .kx .kask em{flex:none;display:flex;align-items:center;min-height:56px;padding:0 26px;border-radius:14px;background:#1745FF;color:#fff;font-style:normal;font-size:17px;font-weight:800}\n@media(max-width:760px){body #cmx .kx .kask{flex-direction:column;align-items:stretch;gap:18px;margin-top:12px;padding:26px 22px 22px;border-radius:28px}body #cmx .kx .kask b{font-size:22px}body #cmx .kx .kask small{font-size:16px}body #cmx .kx .kask em{justify-content:center}}\n</style>\n    <a class=\"kask\" href=\"/hello?t=check\"><span><b>어떤 과정이 맞을지 모르겠다면</b><small>30분 무료 커리어 진단에서 지금 상황을 듣고 맞는 과정을 안내해 드립니다.</small></span><em>무료 커리어 진단 받기</em></a>\n  </section>\n  <section class=\"ks kshift\" id=\"shift\" aria-labelledby=\"kshh\">"
+  ],
+  [
+   "href=\"/hello?v=online\">전화로 무료 커리어 진단 신청",
+   "href=\"/hello?t=check\">무료 커리어 진단 신청하기"
+  ],
+  [
+   "<a class=\"kdirect kleft\" href=\"/hello?v=visit\">방문 진단 신청</a>",
+   "<a class=\"kdirect kleft\" href=\"/hello\">간단히 물어보고 싶다면 상담신청</a>"
+  ]
+ ],
+ "prime": [
+  [
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\">",
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\"><a class=\"knv-a\" href=\"/apply\">수강신청</a>"
+  ],
+  [
+   "<a class=\"nav-sub\" href=\"/hello?v=online\">무료 커리어 진단</a><a class=\"nav-cta\" href=\"/apply\">프로그램 신청</a>",
+   "<a class=\"nav-sub\" href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden>",
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden><a class=\"knv-a\" href=\"/apply\">수강신청 <span class=\"tag11\">바로 신청</span></a><a href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<a href=\"/apply\">모든 프로그램 비교</a>",
+   ""
+  ],
+  [
+   "<a href=\"/hello?v=online\">무료 커리어 진단</a><a href=\"/login\" data-acct-m>",
+   "<a href=\"/hello?t=check\">무료 커리어 진단 <span class=\"tag11\">30분 무료</span></a><a href=\"/login\" data-acct-m>"
+  ]
+ ],
+ "surf": [
+  [
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\">",
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\"><a class=\"knv-a\" href=\"/apply\">수강신청</a>"
+  ],
+  [
+   "<a class=\"nav-sub\" href=\"/hello?v=online\">무료 커리어 진단</a><a class=\"nav-cta\" href=\"/apply\">프로그램 신청</a>",
+   "<a class=\"nav-sub\" href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden>",
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden><a class=\"knv-a\" href=\"/apply\">수강신청 <span class=\"tag11\">바로 신청</span></a><a href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<a href=\"/apply\">모든 프로그램 비교</a>",
+   ""
+  ],
+  [
+   "<a href=\"/hello?v=online\">무료 커리어 진단</a><a href=\"/login\" data-acct-m>",
+   "<a href=\"/hello?t=check\">무료 커리어 진단 <span class=\"tag11\">30분 무료</span></a><a href=\"/login\" data-acct-m>"
+  ]
+ ],
+ "apply": [
+  [
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\">",
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\"><a class=\"knv-a\" href=\"/apply\">수강신청</a>"
+  ],
+  [
+   "<a class=\"nav-sub\" href=\"/hello?v=online\">무료 커리어 진단</a><a class=\"nav-cta\" href=\"/apply\">프로그램 신청</a>",
+   "<a class=\"nav-sub\" href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden>",
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden><a class=\"knv-a\" href=\"/apply\">수강신청 <span class=\"tag11\">바로 신청</span></a><a href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<a href=\"/apply\">모든 프로그램 비교</a>",
+   ""
+  ],
+  [
+   "<a href=\"/hello?v=online\">무료 커리어 진단</a><a href=\"/login\" data-acct-m>",
+   "<a href=\"/hello?t=check\">무료 커리어 진단 <span class=\"tag11\">30분 무료</span></a><a href=\"/login\" data-acct-m>"
+  ],
+  [
+   "<div class=\"kpdc-a\"><a class=\"kpdc-go kmg-on\" href=\"/shop_view/?idx=226\">신청하기</a><a class=\"kpdc-go kmg-off\" href=\"/shop_view/?idx=185\" hidden>신청하기</a><a class=\"kpdc-more\" href=\"/career-prime\">자세히 보기</a></div>",
+   "<div class=\"kpdc-a\" style=\"grid-template-columns:1fr\"><a class=\"kpdc-go kmg-on\" href=\"/shop_view/?idx=226&go=pay\">신청하기</a><a class=\"kpdc-go kmg-off\" href=\"/shop_view/?idx=185&go=pay\" hidden>신청하기</a></div>"
+  ],
+  [
+   "<div class=\"kpdc-a\"><a class=\"kpdc-go\" href=\"/shop_view/?idx=186\">신청하기</a><a class=\"kpdc-more\" href=\"/career-prime\">자세히 보기</a></div>",
+   "<div class=\"kpdc-a\" style=\"grid-template-columns:1fr\"><a class=\"kpdc-go\" href=\"/shop_view/?idx=186&go=pay\">신청하기</a></div>"
+  ],
+  [
+   "<div class=\"kpdc-a\"><a class=\"kpdc-go\" href=\"/shop_view/?idx=221\">신청하기</a><a class=\"kpdc-more\" href=\"/career-surf\">자세히 보기</a></div>",
+   "<div class=\"kpdc-a\" style=\"grid-template-columns:1fr\"><a class=\"kpdc-go\" href=\"/shop_view/?idx=221\">신청하기</a></div>"
+  ],
+  [
+   "<div class=\"kpdc-a\" style=\"grid-template-columns:1fr\"><a class=\"kpdc-go\" href=\"/shop_view/?idx=222\">신청하기</a></div>",
+   "<div class=\"kpdc-a\" style=\"grid-template-columns:1fr\"><a class=\"kpdc-go\" href=\"/shop_view/?idx=222&go=pay\">신청하기</a></div>"
+  ],
+  [
+   "\n    <div class=\"kpd\">",
+   "\n    <style>body #cmx .kx .kpd .kpdc-a{justify-self:end;width:200px}\n@media (max-width:760px){body #cmx .kx .kpd .kpdc-a{align-self:stretch;width:auto}body #cmx .kx .kpd .kpdc-go{min-height:48px}}</style>\n    <div class=\"kpd\">"
+  ],
+  [
+   "<h1 class=\"kh1\">나에게 맞는 취업 컨설팅</h1>",
+   "<h1 class=\"kh1\">수강신청</h1>"
+  ],
+  [
+   "홈</a> / 프로그램 신청</p>",
+   "홈</a> / 수강신청</p>"
+  ],
+  [
+   "</small></p><a href=\"/hello?v=visit\">무료 커리어 진단</a>",
+   "</small></p><a href=\"/hello?t=check\">무료 커리어 진단 받기</a>"
+  ]
+ ],
+ "stories": [
+  [
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\">",
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\"><a class=\"knv-a\" href=\"/apply\">수강신청</a>"
+  ],
+  [
+   "<a class=\"nav-sub\" href=\"/hello?v=online\">무료 커리어 진단</a><a class=\"nav-cta\" href=\"/apply\">프로그램 신청</a>",
+   "<a class=\"nav-sub\" href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden>",
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden><a class=\"knv-a\" href=\"/apply\">수강신청 <span class=\"tag11\">바로 신청</span></a><a href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<a href=\"/apply\">모든 프로그램 비교</a>",
+   ""
+  ],
+  [
+   "<a href=\"/hello?v=online\">무료 커리어 진단</a><a href=\"/login\" data-acct-m>",
+   "<a href=\"/hello?t=check\">무료 커리어 진단 <span class=\"tag11\">30분 무료</span></a><a href=\"/login\" data-acct-m>"
+  ]
+ ],
+ "changemakers": [
+  [
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\">",
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\"><a class=\"knv-a\" href=\"/apply\">수강신청</a>"
+  ],
+  [
+   "<a class=\"nav-sub\" href=\"/hello?v=online\">무료 커리어 진단</a><a class=\"nav-cta\" href=\"/apply\">프로그램 신청</a>",
+   "<a class=\"nav-sub\" href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden>",
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden><a class=\"knv-a\" href=\"/apply\">수강신청 <span class=\"tag11\">바로 신청</span></a><a href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<a href=\"/apply\">모든 프로그램 비교</a>",
+   ""
+  ],
+  [
+   "<a href=\"/hello?v=online\">무료 커리어 진단</a><a href=\"/login\" data-acct-m>",
+   "<a href=\"/hello?t=check\">무료 커리어 진단 <span class=\"tag11\">30분 무료</span></a><a href=\"/login\" data-acct-m>"
+  ]
+ ],
+ "hello": [
+  [
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\">",
+   "<nav class=\"nav\" aria-label=\"주요 메뉴\"><a class=\"knv-a\" href=\"/apply\">수강신청</a>"
+  ],
+  [
+   "<a class=\"nav-sub\" href=\"/hello?v=online\">무료 커리어 진단</a><a class=\"nav-cta\" href=\"/apply\">프로그램 신청</a>",
+   "<a class=\"nav-sub\" href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden>",
+   "<nav class=\"mobile-nav\" id=\"mobileNav\" hidden><a class=\"knv-a\" href=\"/apply\">수강신청 <span class=\"tag11\">바로 신청</span></a><a href=\"/hello\">상담신청</a>"
+  ],
+  [
+   "<a href=\"/apply\">모든 프로그램 비교</a>",
+   ""
+  ],
+  [
+   "<a href=\"/hello?v=online\">무료 커리어 진단</a><a href=\"/login\" data-acct-m>",
+   "<a href=\"/hello?t=check\">무료 커리어 진단 <span class=\"tag11\">30분 무료</span></a><a href=\"/login\" data-acct-m>"
+  ],
+  [
+   "      <div class=\"kfx-side\">",
+   "      <div class=\"kfx-side kq-side\">\n        <p class=\"kcrumb\"><a href=\"/cmx-home\">홈</a> / 상담신청</p>\n        <div class=\"keb\" style=\"margin-top:22px\">CONTACT</div>\n        <h1 class=\"kh1\">궁금한 것부터<br><span class=\"kgt\">편하게 물어보세요.</span></h1>\n        <p class=\"klead\">이름과 연락처만 남기시면 전화드립니다. 상담은 무료입니다.</p>\n        <a class=\"kask2\" href=\"/hello?t=check\"><span><b>내 취업 준비를 자세히 점검받고 싶다면</b>30분 무료 커리어 진단</span><i aria-hidden=\"true\">→</i></a>\n        <a class=\"kask2 kask2--k\" href=\"https://pf.kakao.com/_ixlbVX/chat\" target=\"_blank\" rel=\"noopener\"><span><b>전화가 부담스럽다면</b>카카오톡으로 묻기</span><i aria-hidden=\"true\">→</i></a>\n      </div>\n      <div class=\"kfx-side kc-side\">"
+  ],
+  [
+   "        <h2 class=\"kfh\">무료 커리어 진단 사전신청서</h2>",
+   "        <form id=\"kqf\" novalidate>\n          <h2 class=\"kfh\">상담신청</h2>\n          <div class=\"krow2 kq\">\n            <div><label class=\"kql\" for=\"kqn\">이름</label><input class=\"kin2\" id=\"kqn\" autocomplete=\"name\" maxlength=\"30\"></div>\n            <div><label class=\"kql\" for=\"kqp\">연락처</label><input class=\"kin2\" id=\"kqp\" type=\"tel\" inputmode=\"numeric\" autocomplete=\"tel\" placeholder=\"010-0000-0000\" maxlength=\"13\"></div>\n          </div>\n          <div class=\"kq\"><p>무엇이 궁금하세요?</p><div class=\"kchips\" id=\"kqa\"></div></div>\n          <div class=\"kq\"><p>전화받기 편한 시간 (평일)</p><div class=\"kchips\" id=\"kqt\"></div></div>\n          <label class=\"kagree\"><input type=\"checkbox\" id=\"kqk\"><span>상담 진행을 위한 개인정보(이름, 연락처, 작성 내용) 수집과 이용에 동의합니다. 상담 후 1년간 보관하며 동의하지 않으면 신청할 수 없습니다.</span></label>\n          <p class=\"kerr\" id=\"kqe\" role=\"alert\"></p>\n          <button class=\"kbt kp\" type=\"submit\" id=\"kqs\" style=\"width:100%;margin-top:18px;border:0\">상담 신청하기</button>\n        </form>\n        <div class=\"kdone\" id=\"kqd\" aria-live=\"polite\">\n          <span class=\"kchk\"></span>\n          <h3>상담 신청이 완료되었습니다.</h3>\n          <p id=\"kqm\"></p>\n          <div class=\"ksum\" id=\"kqu\"></div>\n          <div id=\"kqv\" hidden><p style=\"margin-top:24px\"><strong style=\"display:block;font-size:17px;line-height:1.5;font-weight:800;color:#111318\">진단에 필요한 내용을 미리 알려 주세요.</strong>사전 설문을 작성하시면 더 자세히 진단해 드립니다. 15분 정도 걸립니다.</p>\n          <div class=\"kbtns\" style=\"justify-content:center\"><a class=\"kbt kp\" id=\"kqw\" href=\"#\" target=\"_blank\" rel=\"noopener\">사전 설문 작성하기</a></div></div>\n          <div class=\"kbtns\" style=\"justify-content:center\"><a class=\"kbt kl\" href=\"/apply\">과정 보기</a><a class=\"kbt kl\" href=\"/stories\">합격 스토리 보기</a></div>\n        </div>\n        <h2 class=\"kfh kc-h\">무료 커리어 진단 사전신청서</h2>"
+  ],
+  [
+   "<div class=\"kw\">\n  <section class=\"ks ksub\" style=\"padding-bottom:120px\">",
+   "<style>\n#kx:not(.kcheck) :is(.kc-side,.kc-h,#kfm),#kx.kcheck :is(.kq-side,#kqf){display:none!important}\n#cmx .kx .kql{display:block;font-size:15px;font-weight:700;color:#3A3F48;margin-bottom:8px}\n#cmx .kx .kask2{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;padding:20px 24px;border-radius:24px;background:#DCE5FF;color:#111318;text-decoration:none;font-size:20px;line-height:1.4;font-weight:800;letter-spacing:-.035em}\n#cmx .kx .kask2 b{display:block;font-size:15px;line-height:1.5;font-weight:600;letter-spacing:-.02em;color:#3A3F48}#cmx .kx .kask2 i{font-style:normal}\n#cmx .kx .kask2--k{margin-top:10px;background:#F6F5F1}\n#cmx .kx #kqu{white-space:pre-line}\n@media(max-width:760px){#kx:not(.kcheck) .kfx{gap:0}#kx:not(.kcheck) .kq-side{display:contents}#kx:not(.kcheck) .kform{order:1;margin-top:26px}#kx:not(.kcheck) .kq-side .kask2{order:2;margin-top:12px}#cmx .kx .kask2--k{background:#fff}}\n</style>\n<script>if(/[?&](t=check|v=|p=)/.test(location.search))document.getElementById('kx').classList.add('kcheck')</script>\n<div class=\"kw\">\n  <section class=\"ks ksub\" style=\"padding-bottom:120px\">"
+  ],
+  [
+   "popup:'팝업'}",
+   "popup:'팝업',bar:'아래 띠'}"
+  ],
+  [
+   "  /* 단계 이동: 한 화면에 한 단계만 */",
+   "  /* 간단한 상담신청: 한 화면 */\n  var Q={a:'',t:''};\n  function qc(box,items,key){box.innerHTML=items.map(function(t){return '<button type=\"button\" aria-pressed=\"false\">'+t+'</button>'}).join('');box.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(box.children,function(x){x.setAttribute('aria-pressed',x===b)});Q[key]=b.textContent;box.classList.remove('kbad')})}\n  qc($('kqa'),['어떤 과정이 맞는지','비용과 일정','내 취업 준비 진단','그냥 이야기해 보고 싶어요'],'a');\n  qc($('kqt'),['오전 11시부터 12시','오후 2시부터 5시','저녁 5시부터 7시','언제든 괜찮아요'],'t');\n  $('kqp').addEventListener('input',function(){var n=this.value.replace(/[^0-9]/g,'').slice(0,11);this.value=n.length<4?n:n.length<8?n.slice(0,3)+'-'+n.slice(3):n.slice(0,3)+'-'+n.slice(3,n.length-4)+'-'+n.slice(-4)});\n  function qe(m,el){var e=$('kqe');e.textContent=m;e.classList.add('kon');if(el){el.classList.add('kbad');el.scrollIntoView({behavior:'smooth',block:'center'})}}\n  $('kqf').addEventListener('submit',function(ev){\n    ev.preventDefault();$('kqe').classList.remove('kon');[].forEach.call(this.querySelectorAll('.kbad'),function(x){x.classList.remove('kbad')});\n    var name=$('kqn').value.trim(),phone=$('kqp').value.replace(/[^0-9]/g,'');\n    if(!name)return qe('이름을 적어 주세요.',$('kqn'));\n    if(!/^01[016789][0-9]{7,8}$/.test(phone))return qe('연락처를 다시 확인해 주세요.',$('kqp'));\n    if(!Q.a)return qe('궁금한 것을 하나 골라 주세요.',$('kqa'));\n    if(!Q.t)return qe('전화받기 편한 시간을 골라 주세요.',$('kqt'));\n    if(!$('kqk').checked)return qe('개인정보 수집과 이용에 동의해 주세요.',$('kqk').parentNode);\n    var md='비대면 컨설팅 (온라인, 전화)',dt={name:name,phone:phone,email:'',status:'',worry:'',job:'',how:'상담신청 · '+md,time:Q.t,note:'궁금한 것: '+Q.a,mkt:false,\n      content:['[상담신청]','[신청 종류] 상담신청','[신청한 곳] '+kSrc(),'[참여 방식] '+md,'[전화 상담 가능한 시간] '+Q.t,'[가장 막히는 지점] 궁금한 것: '+Q.a,'[관심 프로그램] 아직 모르겠어요'].join('\\n')};\n    var b=$('kqs');b.disabled=true;b.textContent='보내는 중...';\n    /* 미리보기에서는 보내지 않고 완료 화면만 보여 준다 */\n    var local=/^(localhost|127\\.0\\.0\\.1)$/.test(location.hostname);\n    (local?Promise.resolve():window.CMX_SUBMIT(dt,'상담신청 · 간단')).then(function(){\n      if(!local)try{if(window.fbq)fbq('track','Lead',{content_name:'상담신청 · 간단'});if(window.gtag)gtag('event','generate_lead',{method:'quick'})}catch(e){}\n      $('kqf').style.display='none';$('kqm').textContent=Q.t==='언제든 괜찮아요'?'담당자가 평일에 전화드립니다.':'담당자가 평일 '+Q.t+' 사이에 전화드립니다.';\n      $('kqu').textContent='궁금한 것: '+Q.a+'\\n연락처: '+$('kqp').value;\n      if(Q.a==='내 취업 준비 진단'){$('kqv').hidden=false;$('kqw').href='https://docs.google.com/forms/d/e/1FAIpQLSdVD89RP14SSyMmKSZyHjNPxAY_VPXX2r6DK7JMjICSg7H10w/viewform?usp=pp_url&entry.1097521119='+encodeURIComponent(name)+'&entry.968970771='+phone}\n      $('kqd').classList.add('kon');$('kform').scrollIntoView({behavior:'smooth',block:'start'});\n    },function(m){b.disabled=false;b.textContent='상담 신청하기';qe(typeof m==='string'&&m||'전송 중 문제가 생겼어요. 잠시 후 다시 시도하거나 카카오톡으로 알려 주세요.')});\n  });\n\n  /* 단계 이동: 한 화면에 한 단계만 */"
+  ],
+  [
+   "var lines=['[상담신청]',",
+   "var lines=['[상담신청]','[신청 종류] 무료 커리어 진단',"
+  ]
+ ],
+ "footer": [
+  [
+   "<nav class=\\\"nav\\\" aria-label=\\\"주요 메뉴\\\">",
+   "<nav class=\\\"nav\\\" aria-label=\\\"주요 메뉴\\\"><a class=\\\"knv-a\\\" href=\\\"/apply\\\">수강신청</a>"
+  ],
+  [
+   "<a class=\\\"nav-sub\\\" href=\\\"/hello?v=online\\\">무료 커리어 진단</a><a class=\\\"nav-cta\\\" href=\\\"/apply\\\">프로그램 신청</a>",
+   "<a class=\\\"nav-sub\\\" href=\\\"/hello\\\">상담신청</a>"
+  ],
+  [
+   "<nav class=\\\"mobile-nav\\\" id=\\\"mobileNav\\\" hidden>",
+   "<nav class=\\\"mobile-nav\\\" id=\\\"mobileNav\\\" hidden><a class=\\\"knv-a\\\" href=\\\"/apply\\\">수강신청 <span class=\\\"tag11\\\">바로 신청</span></a><a href=\\\"/hello\\\">상담신청</a>"
+  ],
+  [
+   "<a href=\\\"/apply\\\">모든 프로그램 비교</a>",
+   ""
+  ],
+  [
+   "<a href=\\\"/hello?v=online\\\">무료 커리어 진단</a><a href=\\\"/login\\\" data-acct-m>",
+   "<a href=\\\"/hello?t=check\\\">무료 커리어 진단 <span class=\\\"tag11\\\">30분 무료</span></a><a href=\\\"/login\\\" data-acct-m>"
+  ],
+  [
+   "/* 상품 상세: 구매평, Q&A 숨김 */",
+   "body #cmx .site-header .hd-r a.nav-sub:not(:has(~.nav-cta)){background:#1745FF!important;border-color:#1745FF!important;color:#fff!important}body #cmx .site-header .hd-r a.nav-sub:not(:has(~.nav-cta)):hover{background:#0F33D6!important}@media (max-width:480px){body #cmx .site-header .hd-r a.nav-sub:not(:has(~.nav-cta))::after{content:\"상담신청\"!important}}body #cmx .site-header nav.nav a.knv-a:not(#_a),body #cmx nav.mobile-nav a.knv-a:not(#_a){color:#1745FF!important;font-weight:800!important}/* 상품 상세: 구매평, Q&A 숨김 */"
+  ],
+  [
+   "href=\"/hello?from=float\" aria-label=\"무료 커리어 진단\"><i></i>무료 커리어 진단</a>",
+   "href=\"/hello?from=float\" aria-label=\"상담신청\"><i></i>상담신청</a>"
+  ],
+  [
+   "  <a class=\"kbb-s\" href=\"/shop_view/?idx=221\"><span class=\"kbb-g\" data-kbbo></span><span class=\"kbb-n\">4주 7회 취업 부트캠프<b>28 DAYS 그룹</b></span><span class=\"kbb-w\"><s><i>정가 </i>89만원</s><b>49.5만원</b></span><span class=\"kbb-i\" aria-hidden=\"true\">→</span></a>",
+   "  <a class=\"kbb-s\" href=\"/shop_view/?idx=221\"><span class=\"kbb-g\" data-kbbo></span><span class=\"kbb-n\">4주 7회 취업 부트캠프<b>28 DAYS 그룹</b></span><span class=\"kbb-w\"><s><i>정가 </i>89만원</s><b>49.5만원</b></span><span class=\"kbb-i\" aria-hidden=\"true\">→</span></a>\n  <a class=\"kbb-c\" href=\"/hello?t=check&amp;from=bar\"><span class=\"kbb-n\"><i class=\"kbb-q\">어떤 과정이 맞을지 모르겠다면</i><b>무료 커리어 진단</b></span><span class=\"kbb-i\" aria-hidden=\"true\">→</span></a>"
+  ],
+  [
+   "<nav class=\"kbb\" id=\"kbb\"",
+   "<style>\n.kbb{grid-template-columns:1fr 1fr auto}\n.kbb .kbb-c{padding:0 32px 0 28px;background:#111318;color:#fff!important}\n.kbb-c .kbb-q{display:block;font-style:normal}.kbb-c b{font-size:24px}.kbb-c .kbb-i{background:#fff;color:#111318}\n@media(min-width:1024px) and (max-width:1279px){.kbb-p .kbb-i,.kbb-s .kbb-i,.kbb-c .kbb-i{display:none}.kbb .kbb-p .kbb-g{right:56px}.kbb-n b{font-size:23px}.kbb-w b{font-size:27px}.kbb-c b{font-size:21px}}\n@media(max-width:1023px){.kbb-p .kbb-g{right:auto}.kbb{grid-template-columns:1fr 1fr}.kbb .kbb-c{grid-column:1/-1;display:flex;justify-content:center;height:46px;padding:0 16px}.kbb-c .kbb-n{display:flex;align-items:center;gap:8px;font-size:14px;line-height:1.4}.kbb-c .kbb-n b{font-size:15px;font-weight:800;text-decoration:underline;text-underline-offset:4px}.kbb-k{bottom:166px}body.kbb-on{padding-bottom:138px}}\n@media(max-width:760px){.kbb .kbb-p,.kbb .kbb-s{height:78px}.kbb .kbb-c{height:calc(46px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom)}.kbb-k{bottom:calc(152px + env(safe-area-inset-bottom))}body.kbb-on{padding-bottom:124px}}\n</style>\n<script>\n/* /apply 신청하기(go=pay)로 온 분은 상품 화면에서 멈추지 않고 결제 화면으로 넘긴다. 옵션을 고르는 221은 제외 (2026-12-23) */\n(function(){\n  if(location.pathname.indexOf('/shop_view')!==0||!/[?&]go=pay\\b/.test(location.search))return;\n  var m=location.search.match(/[?&]idx=(\\d+)/);if(!m||!/^(185|186|222|226)$/.test(m[1]))return;\n  /* 뒤로 가기를 눌렀을 때 다시 넘어가지 않게 주소에서 go를 먼저 지운다 */\n  try{history.replaceState(null,'','/shop_view/'+'?idx='+m[1])}catch(e){return}\n  var n=0,t=setInterval(function(){\n    var b=[].slice.call(document.querySelectorAll('.shop_view ._btn_buy')).filter(function(e){return e.offsetParent})[0];\n    if(b&&window.SITE_SHOP_DETAIL&&document.readyState==='complete'){clearInterval(t);setTimeout(function(){b.click()},300)}\n    else if(++n>50)clearInterval(t);\n  },200);\n})();\n</script>\n<nav class=\"kbb\" id=\"kbb\""
+  ]
+ ]
+}
